@@ -1,52 +1,23 @@
 <bx:include template="#variables.moduleAssetsDir#/icons.bxm">
 <bx:output>
-<footer class="mk-footer">
-	<div class="mk-footer__inner">
-		<div class="mk-footer__top">
-			<div>
-				<a class="mk-brand" href="#variables.basePath#">
-					<span class="mk-monogram" aria-hidden="true">OT</span>
-					<span class="serif mk-brand__name">#encodeForHTML( variables.siteConfig.name )#</span>
-				</a>
-				<p style="color:var(--muted);font-size:14px;margin:12px 0 0;max-width:320px">
-					DevOps Engineer at Ortus Solutions. Cloud, hybrid &amp; on-premises infrastructure, Kubernetes, IaC, and observability.
-				</p>
-			</div>
-
-			<div class="mk-footer__cols">
-				<div class="mk-footer__col">
-					<div class="mk-footer__col-title">Navigation</div>
-					<a href="#variables.basePath#">Home</a>
-					<a href="#variables.basePath###stack">Tech Stack</a>
-					<a href="#variables.basePath###experience">Experience</a>
-					<a href="#variables.basePath###links">Links</a>
-					<a href="#variables.basePath#privacy/index.html">Privacy Policy</a>
-				</div>
-				<div class="mk-footer__col">
-					<div class="mk-footer__col-title">Connect</div>
-					<a href="mailto:otisnado@ortussolutions.com">Email</a>
-					<a href="https://github.com/otisnado" target="_blank" rel="noopener noreferrer">GitHub</a>
-					<a href="https://www.linkedin.com/in/otisnado/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-					<a href="https://medium.com/@otisnado.io" target="_blank" rel="noopener noreferrer">Medium</a>
-					<a href="https://gitlab.com/otisnado" target="_blank" rel="noopener noreferrer">GitLab</a>
-				</div>
-			</div>
+<footer class="ot-footer">
+	<div class="ot-footer__inner">
+		<div>
+			&copy; #year( now() )# <strong style="color:var(--text)">#encodeForHTML( variables.siteConfig.name )#</strong> &middot; DevOps Engineer
 		</div>
 
-		<div class="mk-footer__bottom">
-			<div>&copy; #year( now() )# #encodeForHTML( variables.siteConfig.name )#.</div>
-			<div class="mk-footer__meta">
-				<a href="https://bxsites.io" target="_blank" rel="noopener noreferrer">
-					#bxsitesIcon( "sparkle" )#
-					<span>Built with BxSites</span>
-				</a>
-				<button type="button" class="mk-top-btn" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
-					<span>Back to top</span>
-					<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-						<polyline points="18 15 12 9 6 15"/>
-					</svg>
-				</button>
-			</div>
+		<div class="ot-footer__links">
+			<a href="mailto:otisnado@ortussolutions.com">Email</a>
+			<a href="https://github.com/otisnado" target="_blank" rel="noopener noreferrer">GitHub</a>
+			<a href="https://www.linkedin.com/in/otisnado/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+			<a href="#variables.basePath#privacy/index.html">Privacy</a>
+			<a href="https://bxsites.io" target="_blank" rel="noopener noreferrer">
+				#bxsitesIcon( "sparkle" )#
+				<span>Built with BxSites</span>
+			</a>
+			<button type="button" class="ot-top-btn" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
+				<span>&uarr; Top</span>
+			</button>
 		</div>
 	</div>
 </footer>

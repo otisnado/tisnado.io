@@ -5,10 +5,10 @@ source: src
 theme:
   name: bootstrap
   options:
-    colorMode: auto
+    colorMode: dark
     breadcrumbs: false
-  logo: "assets/me.png"
-  favicon: "assets/me.png"
+  logo: "assets/favicon.svg"
+  favicon: "assets/favicon.svg"
 search: false
 footer: true
 repo:

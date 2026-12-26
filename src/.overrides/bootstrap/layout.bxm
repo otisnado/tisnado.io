@@ -30,7 +30,7 @@
 
 	<script>
 		( function () {
-			var configuredMode = "#variables.siteConfig.theme.options.colorMode ?: 'auto'#";
+			var configuredMode = "#variables.siteConfig.theme.options.colorMode ?: 'dark'#";
 			var stored = localStorage.getItem( "bxsites-theme" );
 			var prefersDark = window.matchMedia( "(prefers-color-scheme: dark)" ).matches;
 			var wantsDark = stored ? stored === "dark" : ( configuredMode === "dark" || ( configuredMode === "auto" && prefersDark ) );
@@ -42,7 +42,7 @@
 
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600&display=swap">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
 	<link rel="stylesheet" href="#variables.basePath#assets/vendor/bootstrap/bootstrap.min.css">
 	<link rel="stylesheet" href="#themeAssetUrl( 'otisnado.css' )#">
 	<script src="#variables.basePath#assets/vendor/alpine/cdn.min.js" defer></script>
@@ -50,16 +50,11 @@
 <body
 	x-data="{ dark: document.documentElement.getAttribute( 'data-theme' ) === 'dark', menu: false }"
 	x-init="$watch( 'dark', v => { document.documentElement.setAttribute( 'data-theme', v ? 'dark' : 'light' ); localStorage.setItem( 'bxsites-theme', v ? 'dark' : 'light' ) } )">
-<div class="mk">
+<div class="ot-shell">
 	#renderSlot( "header" )#
 
-	<main style="position:relative">
-		<div aria-hidden="true" style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
-			<div class="blob" style="width:420px;height:420px;left:-140px;top:-40px;background:var(--accent)"></div>
-			<div class="blob" style="width:360px;height:360px;right:-120px;top:160px;background:var(--gold)"></div>
-		</div>
-
-		<div class="mk-article-wrap">
+	<main>
+		<div class="ot-article-wrap">
 			<bx:include template="#variables.themeDir#/#variables.bodyFile#">
 		</div>
 	</main>

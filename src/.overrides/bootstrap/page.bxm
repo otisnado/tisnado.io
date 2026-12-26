@@ -1,6 +1,6 @@
 <bx:include template="includes/page-helpers.bxm">
 <bx:output>
-<article class="mk-article">
+<article class="ot-article">
 	<h1 class="page-title" id="page-title">
 		<bx:if len( variables.page.iconHtml )>
 			<span class="page-icon">#variables.page.iconHtml#</span>
@@ -12,7 +12,7 @@
 		<p style="color:var(--muted);font-size:18px;margin-bottom:24px">#encodeForHTML( variables.page.summary )#</p>
 	</bx:if>
 
-	<div class="mk-article-body">
+	<div>
 		#variables.page.contentHtml#
 	</div>
 
