@@ -574,6 +574,211 @@ body {
 	font-weight: 600;
 }
 
+/* Stats strip (luismajano.com inspired) */
+.mk-stats-strip {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+	border: 1px solid var(--line);
+	border-radius: 26px;
+	background: var(--panel);
+	overflow: hidden;
+}
+
+.mk-stat-cell {
+	padding: 24px 26px;
+	border-right: 1px solid var(--line);
+}
+
+.mk-stat-cell:last-child {
+	border-right: 0;
+}
+
+.mk-stat-val {
+	font-family: "Fraunces", Georgia, serif;
+	font-size: clamp(28px, 3vw, 38px);
+	line-height: 1.05;
+	font-weight: 600;
+	color: var(--accentText);
+	letter-spacing: -0.02em;
+}
+
+.mk-stat-label {
+	color: var(--muted);
+	font-size: 14px;
+	margin-top: 8px;
+}
+
+/* Stack / expertise grid */
+.mk-stack-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+	gap: 18px;
+	margin-top: 28px;
+}
+
+.mk-stack-card {
+	border: 1px solid var(--line);
+	background: var(--panel);
+	border-radius: 24px;
+	padding: 24px;
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+}
+
+.mk-stack-card__title {
+	font-family: "Fraunces", Georgia, serif;
+	font-size: 21px;
+	font-weight: 600;
+	margin: 0;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	color: var(--text);
+}
+
+.mk-stack-card__icon {
+	width: 36px;
+	height: 36px;
+	border-radius: 10px;
+	background: var(--accentSoft);
+	color: var(--accentText);
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex: none;
+}
+
+.mk-tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.mk-tag {
+	display: inline-flex;
+	align-items: center;
+	border: 1px solid var(--line2);
+	background: var(--bg);
+	border-radius: 999px;
+	padding: 4px 12px;
+	font-size: 13px;
+	color: var(--text2);
+}
+
+/* Experience timeline */
+.mk-exp-list {
+	display: flex;
+	flex-direction: column;
+	gap: 18px;
+	margin-top: 28px;
+}
+
+.mk-exp-card {
+	border: 1px solid var(--line);
+	background: var(--panel);
+	border-radius: 26px;
+	padding: clamp(22px, 3vw, 32px);
+}
+
+.mk-exp-card--featured {
+	background: linear-gradient(155deg, var(--accentSoft), var(--panel) 55%);
+	border-color: var(--accent);
+}
+
+.mk-exp-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 10px 20px;
+	margin-bottom: 14px;
+}
+
+.mk-exp-role {
+	font-family: "Fraunces", Georgia, serif;
+	font-size: clamp(22px, 2.5vw, 27px);
+	font-weight: 600;
+	line-height: 1.2;
+	margin: 0;
+	color: var(--text);
+}
+
+.mk-exp-company {
+	color: var(--accentText);
+	font-weight: 600;
+	font-size: 15px;
+	margin-top: 4px;
+}
+
+.mk-exp-period {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	border: 1px solid var(--line2);
+	background: var(--glass);
+	border-radius: 999px;
+	padding: 5px 14px;
+	font-size: 13px;
+	font-weight: 500;
+	color: var(--text2);
+	white-space: nowrap;
+}
+
+.mk-exp-bullets {
+	margin: 0;
+	padding-left: 20px;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	color: var(--text2);
+	font-size: 15px;
+}
+
+.mk-exp-bullets li::marker {
+	color: var(--accentText);
+}
+
+/* Beyond work / languages */
+.mk-meta-strip {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+	gap: 16px;
+	margin-top: 22px;
+}
+
+.mk-meta-box {
+	border: 1px solid var(--line);
+	background: var(--panel);
+	border-radius: 20px;
+	padding: 18px 22px;
+}
+
+.mk-meta-box__label {
+	font-size: 12px;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	color: var(--accentText);
+	font-weight: 600;
+	margin-bottom: 6px;
+}
+
+.mk-meta-box__value {
+	color: var(--text2);
+	font-size: 14.5px;
+	margin: 0;
+}
+
+@media (max-width: 720px) {
+	.mk-stat-cell {
+		border-right: 0;
+		border-bottom: 1px solid var(--line);
+	}
+	.mk-stat-cell:last-child {
+		border-bottom: 0;
+	}
+}
+
 /* Inner markdown article pages */
 .mk-article-wrap {
 	position: relative;

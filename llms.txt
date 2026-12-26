@@ -1,6 +1,6 @@
 # Oscar Tisnado
 
-> Oscar Tisnado — SRE in the making at Ortus Solutions. Welcome to my home page.
+> Oscar Tisnado — DevOps Engineer at Ortus Solutions. Cloud, hybrid, Kubernetes, IaC, and observability.
 
 ## Pages
 
