@@ -1,0 +1,53 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build site
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup BoxLang
+        uses: ortus-boxlang/setup-boxlang@1.6.0
+        with:
+          with-commandbox: true
+          modules: bx-sites bx-esapi bx-yaml bx-toml bx-markdown bx-image
+
+      - name: Lint content
+        run: boxlang bxSites lint
+
+      - name: Build site
+        run: boxlang bxSites build
+
+      - name: Verify build output
+        run: |
+          if [[ ! -d site ]] || [[ -z "$(ls -A site 2>/dev/null)" ]]; then
+            echo "::error::bxSites build produced no site/ output"
+            exit 1
+          fi
+
+      - name: Audit built site
+        run: boxlang bxSites audit
+
+      - name: Deploy to GitHub Pages
+        if: github.ref_name == 'main'
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./site
+          keep_files: false
+          cname: otisnado.com

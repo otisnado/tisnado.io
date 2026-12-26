@@ -1,0 +1,31 @@
+name: "Oscar Tisnado"
+description: "Welcome to my home page. If you want to ping me, find my links here."
+baseURL: "https://otisnado.com/"
+source: src
+theme:
+  name: notion
+  options:
+    colorMode: auto
+    breadcrumbs: false
+  logo: "assets/me.png"
+  favicon: "assets/me.png"
+search: false
+footer: true
+repo:
+  url: "https://github.com/otisnado/tisnado.io"
+social:
+  - url: "https://github.com/otisnado"
+    icon: github
+    label: "GitHub"
+  - url: "https://www.linkedin.com/in/otisnado/"
+    icon: linkedin
+    label: "LinkedIn"
+  - url: "https://medium.com/@otisnado.io"
+    icon: generic
+    label: "Medium"
+  - url: "https://gitlab.com/otisnado"
+    icon: generic
+    label: "GitLab"
+nav: []
+markdown:
+  enableAdmonition: true
