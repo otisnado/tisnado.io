@@ -49,7 +49,6 @@ Hands-on, analytical DevOps Engineer focused on automation and continuous improv
 
 ## Links
 
-- [Email](mailto:otisnado@ortussolutions.com)
 - [GitHub](https://github.com/otisnado)
 - [LinkedIn](https://www.linkedin.com/in/otisnado/)
 - [Medium](https://medium.com/@otisnado.io)
