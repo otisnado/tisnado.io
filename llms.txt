@@ -1,0 +1,8 @@
+# Oscar Tisnado
+
+> Welcome to my home page. If you want to ping me, find my links here.
+
+## Pages
+
+- [Home](https://otisnado.com/index.md) ([HTML](https://otisnado.com/index.html))
+- [Privacy Policy](https://otisnado.com/privacy.md) ([HTML](https://otisnado.com/privacy/index.html))
