@@ -9,21 +9,24 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Home - Oscar Tisnado</title>
+	<title>Oscar Tisnado — SRE &amp; Software Engineer</title>
 	<meta property="og:type" content="website">
 	<meta property="og:site_name" content="Oscar Tisnado">
-	<meta property="og:title" content="Home">
+	<meta property="og:title" content="Oscar Tisnado">
+
+	
+		<link rel="canonical" href="https&#x3a;&#x2f;&#x2f;otisnado.com&#x2f;">
+		<meta property="og:url" content="https&#x3a;&#x2f;&#x2f;otisnado.com&#x2f;">
 	
 
-	<link rel="canonical" href="https&#x3a;&#x2f;&#x2f;otisnado.com&#x2f;">
+	
+		<meta name="description" content="Oscar Tisnado &mdash; SRE in the making at Ortus Solutions. Welcome to my home page.">
+		<meta property="og:description" content="Oscar Tisnado &mdash; SRE in the making at Ortus Solutions. Welcome to my home page.">
+	
 
-
-	<meta name="description" content="Welcome to Oscar Tisnado&#x27;s home page.">
-	<meta property="og:description" content="Welcome to Oscar Tisnado&#x27;s home page.">
-
-
-
-	<link rel="icon" href="/assets/me.png">
+	
+		<link rel="icon" href="/assets/me.png">
+	
 
 	<script>
 		( function () {
@@ -36,143 +39,304 @@
 			}
 		} )();
 	</script>
-	<link rel="stylesheet" href="/assets/vendor/highlight/github.min.css">
-	<link rel="stylesheet" href="/assets/theme/style.c6ca6311.css">
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600&display=swap">
+	<link rel="stylesheet" href="/assets/vendor/bootstrap/bootstrap.min.css">
+	<link rel="stylesheet" href="/assets/theme/otisnado.19c7fb01.css">
+	<script src="/assets/vendor/alpine/cdn.min.js" defer></script>
+</head>
+<body
+	x-data="{ dark: document.documentElement.getAttribute( 'data-theme' ) === 'dark', menu: false }"
+	x-init="$watch( 'dark', v => { document.documentElement.setAttribute( 'data-theme', v ? 'dark' : 'light' ); localStorage.setItem( 'bxsites-theme', v ? 'dark' : 'light' ) } )">
+<div class="mk">
 	
 
 
-	<style>
-		.bxsites-nav-nested {
-			border-inline-start: 2px solid var(--bxsites-accent, var(--bxsites-border));
-			margin-inline-start: 0.2rem;
-			padding-inline-start: 0.85rem;
-		}
-	</style>
 
+<header class="mk-header">
+	<div class="mk-pill">
+		<a class="mk-brand" href="/" aria-label="Oscar Tisnado home">
+			<span class="mk-monogram" aria-hidden="true">OT</span>
+			<span class="serif mk-brand__name">Oscar Tisnado</span>
+		</a>
 
+		<nav class="mk-nav-desk" aria-label="Main">
+			<a class="mk-nav-link" href="/" aria-current="page">Home</a>
+			<a class="mk-nav-link" href="/#links">Links</a>
+			<a class="mk-nav-link" href="/privacy/index.html" >Privacy</a>
+		</nav>
 
+		<div class="mk-header-actions">
+			<a class="mk-cta-pill mk-cta-desk" href="https://github.com/otisnado" target="_blank" rel="noopener noreferrer">
+				<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.333-1.754-1.333-1.754-1.089-.744.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.303-5.467-1.332-5.467-5.93 0-1.31.468-2.38 1.235-3.22-.123-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.301 1.23A11.5 11.5 0 0 1 12 5.803c1.02.005 2.045.138 3.003.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.873.118 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.807 5.625-5.48 5.92.43.372.823 1.102.823 2.222 0 1.606-.014 2.898-.014 3.293 0 .322.216.694.825.576C20.565 21.795 24 17.298 24 12c0-6.63-5.37-12-12-12"/></svg>
+				<span>GitHub</span>
+			</a>
 
-
-
-
-	<script src="/assets/vendor/alpine/cdn.min.js" defer></script>
-<meta property="og:url" content="https&#x3a;&#x2f;&#x2f;otisnado.com&#x2f;">
-</head>
-<body class="ntn-body" x-data="{ dark: document.documentElement.getAttribute( 'data-theme' ) === 'dark', navOpen: window.matchMedia( '(min-width: 900px)' ).matches ? ( localStorage.getItem( 'bxsites-nav-open' ) !== null ? localStorage.getItem( 'bxsites-nav-open' ) === 'true' : true ) : false }" x-init="$watch( 'dark', v => { document.documentElement.setAttribute( 'data-theme', v ? 'dark' : 'light' ); localStorage.setItem( 'bxsites-theme', v ? 'dark' : 'light' ) } ); $watch( 'navOpen', v => { if ( window.matchMedia( '(min-width: 900px)' ).matches ) localStorage.setItem( 'bxsites-nav-open', v ) } )">
-	<header class="ntn-header">
-		<button class="ntn-nav-toggle" type="button" aria-controls="bxsites-sidebar" @click="navOpen = !navOpen" :aria-expanded="navOpen.toString()" aria-label="Toggle navigation">☰</button>
-		<a class="ntn-header__brand" href="/"><img class="brand-logo" src="/assets/me.png" alt=""><span class="brand-name">Oscar Tisnado</span></a>
-		<div class="ntn-header__controls">
-
-
-
-			<a class="repo-link" href="https://github.com/otisnado/tisnado.io" target="_blank" rel="noopener noreferrer" aria-label="Repository" title="Repository"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.333-1.754-1.333-1.754-1.089-.744.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.303-5.467-1.332-5.467-5.93 0-1.31.468-2.38 1.235-3.22-.123-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.301 1.23A11.5 11.5 0 0 1 12 5.803c1.02.005 2.045.138 3.003.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.873.118 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.807 5.625-5.48 5.92.43.372.823 1.102.823 2.222 0 1.606-.014 2.898-.014 3.293 0 .322.216.694.825.576C20.565 21.795 24 17.298 24 12c0-6.63-5.37-12-12-12"/></svg></a>
-
-			<button type="button" class="theme-toggle" @click="dark = !dark" aria-label="Toggle dark mode">
+			<button
+				type="button"
+				class="mk-icon-btn"
+				@click="dark = !dark"
+				aria-label="Toggle dark mode"
+				title="Toggle dark mode">
 				<span x-show="!dark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg></span>
 				<span x-show="dark" x-cloak><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
 			</button>
+
+			<button
+				type="button"
+				class="mk-icon-btn mk-burger"
+				@click="menu = !menu"
+				:aria-expanded="menu.toString()"
+				aria-label="Toggle menu">
+				<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+					<line x1="4" y1="7" x2="20" y2="7"/>
+					<line x1="4" y1="12" x2="20" y2="12"/>
+					<line x1="4" y1="17" x2="20" y2="17"/>
+				</svg>
+			</button>
 		</div>
-	</header>
-	<div class="ntn-layout">
-		<nav class="ntn-sidebar" id="bxsites-sidebar" aria-label="Navigation" x-show="navOpen" x-cloak>
-
-			<ul class="ntn-nav"><li class="ntn-nav__item"><a class="ntn-nav__link ntn-nav__link--active" href="/index.html">Home</a></li><li class="ntn-nav__item"><a class="ntn-nav__link" href="/privacy/index.html">🔒 Privacy Policy</a></li></ul>
-			<a class="bxsites-powered-by" href="https://bxsites.io" target="_blank" rel="noopener noreferrer"><img class="bxsites-powered-by__logo" src="/assets/bxsites-logo.svg" alt="" aria-hidden="true"> <span>Powered by BxSites</span></a>
-		</nav>
-		<main class="ntn-content">
-
-
-			<article class="ntn-card">
-
-
-
-				<h1 class="ntn-title" id="page-title"><a href="#page-title" class="anchor"></a>
-
-Home</h1>
-
-
-
-
-
-				<div class="ntn-content-body">
-				<picture><source type="image/webp" srcset="/assets/me-400w.cbc8bee1.webp 400w, /assets/me-512w.cbc8bee1.webp 512w" sizes="(min-width: 800px) 800px, 100vw"><img src="/assets/me.png" srcset="/assets/me-400w.cbc8bee1.png 400w" sizes="(min-width: 800px) 800px, 100vw"  alt="Oscar Tisnado" class="no-zoom" width="128" height="121" style="border-radius: 50%; object-fit: cover;"></picture>
-<h2 id="oscar-tisnado"><a href="#oscar-tisnado" id="oscar-tisnado" name="oscar-tisnado" class="anchor"></a>Oscar Tisnado</h2>
-<p>Welcome to my home page. If you want to ping me, click on one of these links.</p>
-<h2 id="links"><a href="#links" id="links" name="links" class="anchor"></a>Links</h2>
-<div class="bxsites-cards"><a class="bxsites-card" href="https://github.com/otisnado"><div class="bxsites-card__icon"><svg class="bxsites-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,104v8a48,48,0,0,1-48,48H136a32,32,0,0,1,32,32v40H104V192a32,32,0,0,1,32-32H112a48,48,0,0,1-48-48v-8a49.28,49.28,0,0,1,8.51-27.3A51.92,51.92,0,0,1,76,32a52,52,0,0,1,43.83,24h32.34A52,52,0,0,1,196,32a51.92,51.92,0,0,1,3.49,44.7A49.28,49.28,0,0,1,208,104Z" opacity="0.2"/><path d="M208.3,75.68A59.74,59.74,0,0,0,202.93,28,8,8,0,0,0,196,24a59.75,59.75,0,0,0-48,24H124A59.75,59.75,0,0,0,76,24a8,8,0,0,0-6.93,4,59.78,59.78,0,0,0-5.38,47.68A58.14,58.14,0,0,0,56,104v8a56.06,56.06,0,0,0,48.44,55.47A39.8,39.8,0,0,0,96,192v8H72a24,24,0,0,1-24-24A40,40,0,0,0,8,136a8,8,0,0,0,0,16,24,24,0,0,1,24,24,40,40,0,0,0,40,40H96v16a8,8,0,0,0,16,0V192a24,24,0,0,1,48,0v40a8,8,0,0,0,16,0V192a39.8,39.8,0,0,0-8.44-24.53A56.06,56.06,0,0,0,216,112v-8A58,58,0,0,0,208.3,75.68ZM200,112a40,40,0,0,1-40,40H112a40,40,0,0,1-40-40v-8a41.74,41.74,0,0,1,6.9-22.48A8,8,0,0,0,80,73.83a43.81,43.81,0,0,1,.79-33.58,43.88,43.88,0,0,1,32.32,20.06A8,8,0,0,0,119.82,64h32.35a8,8,0,0,0,6.74-3.69,43.87,43.87,0,0,1,32.32-20.06A43.81,43.81,0,0,1,192,73.83a8.09,8.09,0,0,0,1,7.65A41.76,41.76,0,0,1,200,104Z"/></svg></div><div class="bxsites-card__title">GitHub</div><div class="bxsites-card__body"><p>Check out my repositories and open-source contributions.</p>
-</div></a><a class="bxsites-card" href="https://www.linkedin.com/in/otisnado/"><div class="bxsites-card__icon"><svg class="bxsites-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224,40V216a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V40a8,8,0,0,1,8-8H216A8,8,0,0,1,224,40Z" opacity="0.2"/><path d="M216,24H40A16,16,0,0,0,24,40V216a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V40A16,16,0,0,0,216,24Zm0,192H40V40H216V216ZM96,112v64a8,8,0,0,1-16,0V112a8,8,0,0,1,16,0Zm88,28v36a8,8,0,0,1-16,0V140a20,20,0,0,0-40,0v36a8,8,0,0,1-16,0V112a8,8,0,0,1,15.79-1.78A36,36,0,0,1,184,140ZM100,84A12,12,0,1,1,88,72,12,12,0,0,1,100,84Z"/></svg></div><div class="bxsites-card__title">LinkedIn</div><div class="bxsites-card__body"><p>Connect with me on LinkedIn.</p>
-</div></a><a class="bxsites-card" href="https://medium.com/@otisnado.io"><div class="bxsites-card__icon"><svg class="bxsites-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,128A56,56,0,1,1,72,72,56,56,0,0,1,128,128Zm56-56c-13.25,0-24,25.07-24,56s10.75,56,24,56,24-25.07,24-56S197.25,72,184,72Z" opacity="0.2"/><path d="M72,64a64,64,0,1,0,64,64A64.07,64.07,0,0,0,72,64Zm0,112a48,48,0,1,1,48-48A48.05,48.05,0,0,1,72,176ZM184,64c-5.68,0-16.4,2.76-24.32,21.25C154.73,96.8,152,112,152,128s2.73,31.2,7.68,42.75C167.6,189.24,178.32,192,184,192s16.4-2.76,24.32-21.25C213.27,159.2,216,144,216,128s-2.73-31.2-7.68-42.75C200.4,66.76,189.68,64,184,64Zm0,112c-5.64,0-16-18.22-16-48s10.36-48,16-48,16,18.22,16,48S189.64,176,184,176ZM248,72V184a8,8,0,0,1-16,0V72a8,8,0,0,1,16,0Z"/></svg></div><div class="bxsites-card__title">Medium</div><div class="bxsites-card__body"><p>Read my articles on Medium.</p>
-</div></a><a class="bxsites-card" href="https://gitlab.com/otisnado"><div class="bxsites-card__icon"><svg class="bxsites-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.23,110.84,128,176,35.77,110.84,53.5,43A3.93,3.93,0,0,1,61,42.62L80.65,96h94.7L195,42.62a3.93,3.93,0,0,1,7.53.38Z" opacity="0.2"/><path d="M230.15,117.1,210.25,41a11.94,11.94,0,0,0-22.79-1.11L169.78,88H86.22L68.54,39.87A11.94,11.94,0,0,0,45.75,41L25.85,117.1a57.19,57.19,0,0,0,22,61l73.27,51.76a11.91,11.91,0,0,0,13.74,0l73.27-51.76A57.19,57.19,0,0,0,230.15,117.1ZM58,57.5,73.13,98.76A8,8,0,0,0,80.64,104h94.72a8,8,0,0,0,7.51-5.24L198,57.5l13.07,50L128,166.21,44.9,107.5ZM40.68,124.11,114.13,176,93.41,190.65,57.09,165A41.06,41.06,0,0,1,40.68,124.11Zm87.32,91-20.73-14.65L128,185.8l20.73,14.64ZM198.91,165l-36.32,25.66L141.87,176l73.45-51.9A41.06,41.06,0,0,1,198.91,165Z"/></svg></div><div class="bxsites-card__title">GitLab</div><div class="bxsites-card__body"><p>View my projects on GitLab.</p>
-</div></a><a class="bxsites-card" href="https://otisnado.com"><div class="bxsites-card__icon"><svg class="bxsites-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a96,96,0,1,1-96-96A96,96,0,0,1,224,128Z" opacity="0.2"/><path d="M128,24h0A104,104,0,1,0,232,128,104.12,104.12,0,0,0,128,24Zm88,104a87.61,87.61,0,0,1-3.33,24H174.16a157.44,157.44,0,0,0,0-48h38.51A87.61,87.61,0,0,1,216,128ZM102,168H154a115.11,115.11,0,0,1-26,45A115.27,115.27,0,0,1,102,168Zm-3.9-16a140.84,140.84,0,0,1,0-48h59.88a140.84,140.84,0,0,1,0,48ZM40,128a87.61,87.61,0,0,1,3.33-24H81.84a157.44,157.44,0,0,0,0,48H43.33A87.61,87.61,0,0,1,40,128ZM154,88H102a115.11,115.11,0,0,1,26-45A115.27,115.27,0,0,1,154,88Zm52.33,0H170.71a135.28,135.28,0,0,0-22.3-45.6A88.29,88.29,0,0,1,206.37,88ZM107.59,42.4A135.28,135.28,0,0,0,85.29,88H49.63A88.29,88.29,0,0,1,107.59,42.4ZM49.63,168H85.29a135.28,135.28,0,0,0,22.3,45.6A88.29,88.29,0,0,1,49.63,168Zm98.78,45.6a135.28,135.28,0,0,0,22.3-45.6h35.66A88.29,88.29,0,0,1,148.41,213.6Z"/></svg></div><div class="bxsites-card__title">This website</div><div class="bxsites-card__body"><p>Visit otisnado.com.</p>
-</div></a></div>
-<p><a href="/privacy/index.html">Privacy Policy</a></p>
-
-			</div>
-
-	<div class="page-meta"><a href="/index.md" download><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="M8 15v-3l1.5 2 1.5-2v3"/><path d="M14.5 12v4M13 15.5l1.5 1.5 1.5-1.5"/></svg> Download Markdown</a><a href="https://github.com/otisnado/tisnado.io/issues/new?title=Issue%20with%3A%20Home&amp;body=Found%20on%3A%20https%3A%2F%2Fotisnado.com%2F" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg> Report an issue</a></div>
-
-			</article>
-
-			<nav class="ntn-page-nav" aria-label="Page navigation">
-
-
-				<span></span>
-
-
-				<a class="ntn-page-nav__card ntn-page-nav__card--next" href="/privacy/index.html">
-					<span class="ntn-page-nav__text">
-						<span class="ntn-page-nav__label">Next</span>
-						<span class="ntn-page-nav__title">Privacy Policy</span>
-					</span>
-					<span class="ntn-page-nav__icon"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></span>
-				</a>
-
-			</nav>
-
-
-
-
-
-
-		</main>
-
 	</div>
 
-	<footer class="bxsites-footer">
-		<div class="bxsites-footer__inner">
-			<div class="bxsites-footer__copy">&copy; 2026 Oscar Tisnado</div>
+	<nav class="mk-mobile-menu" x-show="menu" x-cloak @click.outside="menu = false" aria-label="Mobile navigation">
+		<a href="/" @click="menu = false" aria-current="page">Home</a>
+		<a href="/#links" @click="menu = false">Links</a>
+		<a href="/privacy/index.html" @click="menu = false" >Privacy Policy</a>
+		<a href="https://github.com/otisnado" target="_blank" rel="noopener noreferrer" @click="menu = false">GitHub</a>
+	</nav>
+</header>
 
-			<div class="bxsites-footer__social"><a class="social-link" href="https://github.com/otisnado" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.333-1.754-1.333-1.754-1.089-.744.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.303-5.467-1.332-5.467-5.93 0-1.31.468-2.38 1.235-3.22-.123-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.301 1.23A11.5 11.5 0 0 1 12 5.803c1.02.005 2.045.138 3.003.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.873.118 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.807 5.625-5.48 5.92.43.372.823 1.102.823 2.222 0 1.606-.014 2.898-.014 3.293 0 .322.216.694.825.576C20.565 21.795 24 17.298 24 12c0-6.63-5.37-12-12-12"/></svg></a><a class="social-link" href="https://www.linkedin.com/in/otisnado/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286ZM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124ZM7.119 20.452H3.554V9h3.565v11.452ZM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003Z"/></svg></a><a class="social-link" href="https://medium.com/@otisnado.io" target="_blank" rel="noopener noreferrer" aria-label="Medium" title="Medium"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg></a><a class="social-link" href="https://gitlab.com/otisnado" target="_blank" rel="noopener noreferrer" aria-label="GitLab" title="GitLab"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg></a></div>
 
-			<div class="bxsites-footer__credit">Built with <a href="https://bxsites.io" target="_blank" rel="noopener noreferrer">BxSites</a></div>
+
+	<main>
+		<div class="mk-hero-wrap">
+			<div aria-hidden="true" style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+				<div class="blob" style="width:500px;height:500px;left:-120px;top:-60px;background:var(--accent)"></div>
+				<div class="blob" style="width:420px;height:420px;right:-100px;top:100px;background:var(--gold)"></div>
+			</div>
+
+			<section class="mk-sec">
+				<div class="mk-hero">
+					<div>
+						<div class="mk-status-pill in">
+							<span class="mk-pulse-dot" aria-hidden="true"></span>
+							<span>SRE in the making &middot; Ortus Solutions</span>
+						</div>
+
+						<h1 class="serif mk-hero-title in d1">
+							Oscar<br><em>Tisnado</em>
+						</h1>
+
+						<p class="serif mk-hero-lead in d2">
+							Building reliable <em>cloud infrastructure</em>, automation, and web platforms.
+						</p>
+
+						<p class="mk-hero-bio in d3">
+							Welcome to my home page. If you want to ping me, follow my work, or connect online, pick any of the channels below.
+						</p>
+
+						<div class="mk-hero-ctas in d4">
+							<a class="mk-btn-primary" href="#links">
+								<span>Connect with me</span>
+								<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<line x1="5" y1="12" x2="19" y2="12"/>
+									<polyline points="12 5 19 12 12 19"/>
+								</svg>
+							</a>
+							<a class="mk-btn-outline" href="https://github.com/otisnado" target="_blank" rel="noopener noreferrer">
+								<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.333-1.754-1.333-1.754-1.089-.744.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.303-5.467-1.332-5.467-5.93 0-1.31.468-2.38 1.235-3.22-.123-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.301 1.23A11.5 11.5 0 0 1 12 5.803c1.02.005 2.045.138 3.003.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.873.118 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.807 5.625-5.48 5.92.43.372.823 1.102.823 2.222 0 1.606-.014 2.898-.014 3.293 0 .322.216.694.825.576C20.565 21.795 24 17.298 24 12c0-6.63-5.37-12-12-12"/></svg>
+								<span>Explore GitHub</span>
+							</a>
+						</div>
+
+						<div class="mk-social-row in d4">
+							<a class="mk-social-circle" href="https://github.com/otisnado" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+								<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.333-1.754-1.333-1.754-1.089-.744.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.303-5.467-1.332-5.467-5.93 0-1.31.468-2.38 1.235-3.22-.123-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.301 1.23A11.5 11.5 0 0 1 12 5.803c1.02.005 2.045.138 3.003.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.873.118 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.807 5.625-5.48 5.92.43.372.823 1.102.823 2.222 0 1.606-.014 2.898-.014 3.293 0 .322.216.694.825.576C20.565 21.795 24 17.298 24 12c0-6.63-5.37-12-12-12"/></svg>
+							</a>
+							<a class="mk-social-circle" href="https://www.linkedin.com/in/otisnado/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+								<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286ZM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124ZM7.119 20.452H3.554V9h3.565v11.452ZM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003Z"/></svg>
+							</a>
+							<a class="mk-social-circle" href="https://medium.com/@otisnado.io" target="_blank" rel="noopener noreferrer" aria-label="Medium" title="Medium">
+								<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.285 7.269a.733.733 0 0 0-.24-.619l-1.77-2.133v-.32h5.498l4.25 9.32 3.736-9.32H21v.319l-1.515 1.451a.45.45 0 0 0-.168.425v10.666a.448.448 0 0 0 .168.425l1.479 1.451v.319h-7.436v-.319l1.529-1.487c.152-.15.152-.195.152-.425V8.401l-4.255 10.785h-.575L5.43 8.401v7.249c-.041.305.06.612.275.833l1.995 2.421v.319H2v-.319l1.995-2.421a.973.973 0 0 0 .257-.833V7.269Z"/></svg>
+							</a>
+							<a class="mk-social-circle" href="https://gitlab.com/otisnado" target="_blank" rel="noopener noreferrer" aria-label="GitLab" title="GitLab">
+								<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="m23.6004 9.5927-.0337-.0862L20.3.9814a.851.851 0 0 0-.3362-.405.8748.8748 0 0 0-.9997.0539.8748.8748 0 0 0-.29.4399l-2.2055 6.748H7.5375l-2.2057-6.748a.8573.8573 0 0 0-.29-.4412.8748.8748 0 0 0-.9997-.0537.8585.8585 0 0 0-.3362.4049L.4332 9.5015l-.0325.0862a6.0657 6.0657 0 0 0 2.0119 7.0105l.0113.0087.03.0213 4.976 3.7264 2.462 1.8633 1.4995 1.1321a1.0085 1.0085 0 0 0 1.2197 0l1.4995-1.1321 2.4619-1.8633 5.006-3.7489.0125-.01a6.0682 6.0682 0 0 0 2.0094-7.003z"/></svg>
+							</a>
+						</div>
+					</div>
+
+					<div class="mk-portrait-wrap in d2">
+						<div class="mk-orbit-ring spin" aria-hidden="true"></div>
+						<div class="mk-portrait-frame">
+							<img src="/assets/me.png" alt="Oscar Tisnado" width="512" height="485">
+						</div>
+
+						<div class="mk-chip mk-chip--left float" style="left:-4%;top:12%">
+							<span class="mk-chip__icon"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2c.3 3.6 1 6.2 2.1 7.9C15.2 11.5 17 12.5 20 13c-3 .5-4.8 1.5-5.9 3.1C13 17.8 12.3 20.4 12 24c-.3-3.6-1-6.2-2.1-7.9C8.8 14.5 7 13.5 4 13c3-.5 4.8-1.5 5.9-3.1C11 8.2 11.7 5.6 12 2Z"/></svg></span>
+							<span>SRE in the making</span>
+						</div>
+
+						<div class="mk-chip mk-chip--right float" style="right:-4%;top:46%;animation-delay:-2s">
+							<span class="mk-chip__icon"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+							<span>Ortus Solutions</span>
+						</div>
+
+						<div class="mk-chip float" style="left:6%;bottom:6%;animation-delay:-4s">
+							<span class="mk-chip__icon"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.333-1.754-1.333-1.754-1.089-.744.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.303-5.467-1.332-5.467-5.93 0-1.31.468-2.38 1.235-3.22-.123-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.301 1.23A11.5 11.5 0 0 1 12 5.803c1.02.005 2.045.138 3.003.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.873.118 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.807 5.625-5.48 5.92.43.372.823 1.102.823 2.222 0 1.606-.014 2.898-.014 3.293 0 .322.216.694.825.576C20.565 21.795 24 17.298 24 12c0-6.63-5.37-12-12-12"/></svg></span>
+							<span>Open source &amp; infra</span>
+						</div>
+					</div>
+				</div>
+			</section>
 		</div>
-	</footer>
 
-	<script src="/assets/vendor/highlight/highlight.min.js"></script>
-	<script src="/assets/highlight-boxlang.c59b5de4.js"></script>
-	<script>hljs.highlightAll();</script>
-	<script src="/assets/code-lines.66ad0c90.js"></script>
-	<script src="/assets/copy-code.a5acc8cc.js" defer></script>
-	<script src="/assets/admonition-collapse.df9b134e.js" defer></script>
-	<script src="/assets/nav-toggle.6bc5dbe8.js" defer></script>
-	<script src="/assets/toc-collapse.cb73e778.js" defer></script>
-	<script src="/assets/tabs.24dffad6.js" defer></script>
-	<script src="/assets/conditional-content-init.9ef1e0f9.js" defer></script>
-	<script src="/assets/course-progress.3813411a.js" defer></script>
-	<script src="/assets/prompt-init.774781de.js" defer></script>
-	<script src="/assets/contact-form-init.7f7be308.js" defer></script>
+		<section class="mk-sec" id="links" style="padding-top:32px;padding-bottom:64px">
+			<div class="mk-eyebrow">
+				<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+				<span>Links</span>
+			</div>
+			<h2 class="serif mk-sec-title">Find me <em>across the web</em></h2>
+			<p style="color:var(--muted);max-width:600px;margin:0">
+				If you want to reach out, follow my technical notes, or explore what I am working on, start here.
+			</p>
 
+			<div class="mk-links-grid">
+				<a class="mk-link-card lift" href="https://github.com/otisnado" target="_blank" rel="noopener noreferrer">
+					<div>
+						<div class="mk-link-card__head">
+							<span class="mk-link-card__badge"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.333-1.754-1.333-1.754-1.089-.744.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.418-1.305.762-1.605-2.665-.303-5.467-1.332-5.467-5.93 0-1.31.468-2.38 1.235-3.22-.123-.303-.535-1.523.117-3.176 0 0 1.008-.322 3.301 1.23A11.5 11.5 0 0 1 12 5.803c1.02.005 2.045.138 3.003.404 2.29-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.873.118 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.807 5.625-5.48 5.92.43.372.823 1.102.823 2.222 0 1.606-.014 2.898-.014 3.293 0 .322.216.694.825.576C20.565 21.795 24 17.298 24 12c0-6.63-5.37-12-12-12"/></svg></span>
+							<span class="mk-link-card__handle">@otisnado</span>
+						</div>
+						<h3 class="mk-link-card__title" style="margin-top:16px">GitHub</h3>
+						<p class="mk-link-card__desc">Repositories, Kubernetes &amp; homelab automation, and open-source contributions.</p>
+					</div>
+					<div class="mk-link-card__foot">
+						<span>Visit GitHub</span>
+						<span class="go">&rarr;</span>
+					</div>
+				</a>
 
+				<a class="mk-link-card lift" href="https://www.linkedin.com/in/otisnado/" target="_blank" rel="noopener noreferrer">
+					<div>
+						<div class="mk-link-card__head">
+							<span class="mk-link-card__badge"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286ZM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124ZM7.119 20.452H3.554V9h3.565v11.452ZM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003Z"/></svg></span>
+							<span class="mk-link-card__handle">in/otisnado</span>
+						</div>
+						<h3 class="mk-link-card__title" style="margin-top:16px">LinkedIn</h3>
+						<p class="mk-link-card__desc">Professional profile, background, and direct connection requests.</p>
+					</div>
+					<div class="mk-link-card__foot">
+						<span>Connect on LinkedIn</span>
+						<span class="go">&rarr;</span>
+					</div>
+				</a>
 
+				<a class="mk-link-card lift" href="https://medium.com/@otisnado.io" target="_blank" rel="noopener noreferrer">
+					<div>
+						<div class="mk-link-card__head">
+							<span class="mk-link-card__badge">
+								<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.285 7.269a.733.733 0 0 0-.24-.619l-1.77-2.133v-.32h5.498l4.25 9.32 3.736-9.32H21v.319l-1.515 1.451a.45.45 0 0 0-.168.425v10.666a.448.448 0 0 0 .168.425l1.479 1.451v.319h-7.436v-.319l1.529-1.487c.152-.15.152-.195.152-.425V8.401l-4.255 10.785h-.575L5.43 8.401v7.249c-.041.305.06.612.275.833l1.995 2.421v.319H2v-.319l1.995-2.421a.973.973 0 0 0 .257-.833V7.269Z"/></svg>
+							</span>
+							<span class="mk-link-card__handle">@otisnado.io</span>
+						</div>
+						<h3 class="mk-link-card__title" style="margin-top:16px">Medium</h3>
+						<p class="mk-link-card__desc">Articles, technical guides, and notes published on Medium.</p>
+					</div>
+					<div class="mk-link-card__foot">
+						<span>Read on Medium</span>
+						<span class="go">&rarr;</span>
+					</div>
+				</a>
 
+				<a class="mk-link-card lift" href="https://gitlab.com/otisnado" target="_blank" rel="noopener noreferrer">
+					<div>
+						<div class="mk-link-card__head">
+							<span class="mk-link-card__badge">
+								<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="m23.6004 9.5927-.0337-.0862L20.3.9814a.851.851 0 0 0-.3362-.405.8748.8748 0 0 0-.9997.0539.8748.8748 0 0 0-.29.4399l-2.2055 6.748H7.5375l-2.2057-6.748a.8573.8573 0 0 0-.29-.4412.8748.8748 0 0 0-.9997-.0537.8585.8585 0 0 0-.3362.4049L.4332 9.5015l-.0325.0862a6.0657 6.0657 0 0 0 2.0119 7.0105l.0113.0087.03.0213 4.976 3.7264 2.462 1.8633 1.4995 1.1321a1.0085 1.0085 0 0 0 1.2197 0l1.4995-1.1321 2.4619-1.8633 5.006-3.7489.0125-.01a6.0682 6.0682 0 0 0 2.0094-7.003z"/></svg>
+							</span>
+							<span class="mk-link-card__handle">@otisnado</span>
+						</div>
+						<h3 class="mk-link-card__title" style="margin-top:16px">GitLab</h3>
+						<p class="mk-link-card__desc">Additional projects, pipelines, and repositories hosted on GitLab.</p>
+					</div>
+					<div class="mk-link-card__foot">
+						<span>Visit GitLab</span>
+						<span class="go">&rarr;</span>
+					</div>
+				</a>
 
-
-
+				<a class="mk-link-card lift" href="/privacy/index.html">
+					<div>
+						<div class="mk-link-card__head">
+							<span class="mk-link-card__badge"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+							<span class="mk-link-card__handle">otisnado.com</span>
+						</div>
+						<h3 class="mk-link-card__title" style="margin-top:16px">Privacy Policy</h3>
+						<p class="mk-link-card__desc">How this static site works with GitHub Pages and Cloudflare delivery.</p>
+					</div>
+					<div class="mk-link-card__foot">
+						<span>Read overview</span>
+						<span class="go">&rarr;</span>
+					</div>
+				</a>
+			</div>
+		</section>
+	</main>
 
 	
+
+
+<footer class="mk-footer">
+	<div class="mk-footer__inner">
+		<div class="mk-footer__top">
+			<div>
+				<a class="mk-brand" href="/">
+					<span class="mk-monogram" aria-hidden="true">OT</span>
+					<span class="serif mk-brand__name">Oscar Tisnado</span>
+				</a>
+				<p style="color:var(--muted);font-size:14px;margin:12px 0 0;max-width:300px">
+					SRE in the making at Ortus Solutions. Personal home page &amp; links.
+				</p>
+			</div>
+
+			<div class="mk-footer__cols">
+				<div class="mk-footer__col">
+					<div class="mk-footer__col-title">Site</div>
+					<a href="/">Home</a>
+					<a href="/#links">Links</a>
+					<a href="/privacy/index.html">Privacy Policy</a>
+				</div>
+				<div class="mk-footer__col">
+					<div class="mk-footer__col-title">Connect</div>
+					<a href="https://github.com/otisnado" target="_blank" rel="noopener noreferrer">GitHub</a>
+					<a href="https://www.linkedin.com/in/otisnado/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+					<a href="https://medium.com/@otisnado.io" target="_blank" rel="noopener noreferrer">Medium</a>
+					<a href="https://gitlab.com/otisnado" target="_blank" rel="noopener noreferrer">GitLab</a>
+				</div>
+			</div>
+		</div>
+
+		<div class="mk-footer__bottom">
+			<div>&copy; 2026 Oscar Tisnado.</div>
+			<div class="mk-footer__meta">
+				<a href="https://bxsites.io" target="_blank" rel="noopener noreferrer">
+					<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2c.3 3.6 1 6.2 2.1 7.9C15.2 11.5 17 12.5 20 13c-3 .5-4.8 1.5-5.9 3.1C13 17.8 12.3 20.4 12 24c-.3-3.6-1-6.2-2.1-7.9C8.8 14.5 7 13.5 4 13c3-.5 4.8-1.5 5.9-3.1C11 8.2 11.7 5.6 12 2Z"/></svg>
+					<span>Built with BxSites</span>
+				</a>
+				<button type="button" class="mk-top-btn" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
+					<span>Back to top</span>
+					<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+						<polyline points="18 15 12 9 6 15"/>
+					</svg>
+				</button>
+			</div>
+		</div>
+	</div>
+</footer>
+
+
+</div>
 </body>
 </html>
-
-
 
