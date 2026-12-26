@@ -1,0 +1,237 @@
+<bx:include template="#variables.moduleAssetsDir#/icons.bxm">
+<bx:include template="includes/site-helpers.bxm">
+<bx:script>
+	variables.faviconUrl = trim( variables.siteConfig.theme.favicon ?: "" );
+	variables.ogDescription = len( variables.page.description ?: "" ) ? variables.page.description : ( variables.siteConfig.description ?: "" );
+	variables.canonicalHome = reReplace( trim( variables.page.canonicalUrl ?: "" ), "index\.html$", "" );
+</bx:script>
+<bx:output>
+<!doctype html>
+<html lang="#encodeForHTML( variables.currentLocale.len() ? variables.currentLocale : 'en' )#" dir="#encodeForHTML( variables.currentLocaleDir )#">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>#encodeForHTML( variables.siteConfig.name )# — SRE &amp; Software Engineer</title>
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="#encodeForHTML( variables.siteConfig.name )#">
+	<meta property="og:title" content="#encodeForHTML( variables.siteConfig.name )#">
+
+	<bx:if len( variables.canonicalHome )>
+		<link rel="canonical" href="#encodeForHTML( variables.canonicalHome )#">
+		<meta property="og:url" content="#encodeForHTML( variables.canonicalHome )#">
+	</bx:if>
+
+	<bx:if len( variables.ogDescription )>
+		<meta name="description" content="#encodeForHTML( variables.ogDescription )#">
+		<meta property="og:description" content="#encodeForHTML( variables.ogDescription )#">
+	</bx:if>
+
+	<bx:if len( variables.faviconUrl )>
+		<link rel="icon" href="#resolveAssetUrl( variables.faviconUrl )#">
+	</bx:if>
+
+	<script>
+		( function () {
+			var configuredMode = "#variables.siteConfig.theme.options.colorMode ?: 'auto'#";
+			var stored = localStorage.getItem( "bxsites-theme" );
+			var prefersDark = window.matchMedia( "(prefers-color-scheme: dark)" ).matches;
+			var wantsDark = stored ? stored === "dark" : ( configuredMode === "dark" || ( configuredMode === "auto" && prefersDark ) );
+			if ( wantsDark ) {
+				document.documentElement.setAttribute( "data-theme", "dark" );
+			}
+		} )();
+	</script>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600&display=swap">
+	<link rel="stylesheet" href="#variables.basePath#assets/vendor/bootstrap/bootstrap.min.css">
+	<link rel="stylesheet" href="#themeAssetUrl( 'otisnado.css' )#">
+	<script src="#variables.basePath#assets/vendor/alpine/cdn.min.js" defer></script>
+</head>
+<body
+	x-data="{ dark: document.documentElement.getAttribute( 'data-theme' ) === 'dark', menu: false }"
+	x-init="$watch( 'dark', v => { document.documentElement.setAttribute( 'data-theme', v ? 'dark' : 'light' ); localStorage.setItem( 'bxsites-theme', v ? 'dark' : 'light' ) } )">
+<div class="mk">
+	#renderSlot( "header" )#
+
+	<main>
+		<div class="mk-hero-wrap">
+			<div aria-hidden="true" style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+				<div class="blob" style="width:500px;height:500px;left:-120px;top:-60px;background:var(--accent)"></div>
+				<div class="blob" style="width:420px;height:420px;right:-100px;top:100px;background:var(--gold)"></div>
+			</div>
+
+			<section class="mk-sec">
+				<div class="mk-hero">
+					<div>
+						<div class="mk-status-pill in">
+							<span class="mk-pulse-dot" aria-hidden="true"></span>
+							<span>SRE in the making &middot; Ortus Solutions</span>
+						</div>
+
+						<h1 class="serif mk-hero-title in d1">
+							Oscar<br><em>Tisnado</em>
+						</h1>
+
+						<p class="serif mk-hero-lead in d2">
+							Building reliable <em>cloud infrastructure</em>, automation, and web platforms.
+						</p>
+
+						<p class="mk-hero-bio in d3">
+							Welcome to my home page. If you want to ping me, follow my work, or connect online, pick any of the channels below.
+						</p>
+
+						<div class="mk-hero-ctas in d4">
+							<a class="mk-btn-primary" href="##links">
+								<span>Connect with me</span>
+								<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+									<line x1="5" y1="12" x2="19" y2="12"/>
+									<polyline points="12 5 19 12 12 19"/>
+								</svg>
+							</a>
+							<a class="mk-btn-outline" href="https://github.com/otisnado" target="_blank" rel="noopener noreferrer">
+								#bxsitesIcon( "github" )#
+								<span>Explore GitHub</span>
+							</a>
+						</div>
+
+						<div class="mk-social-row in d4">
+							<a class="mk-social-circle" href="https://github.com/otisnado" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+								#bxsitesIcon( "github" )#
+							</a>
+							<a class="mk-social-circle" href="https://www.linkedin.com/in/otisnado/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+								#bxsitesIcon( "linkedin" )#
+							</a>
+							<a class="mk-social-circle" href="https://medium.com/@otisnado.io" target="_blank" rel="noopener noreferrer" aria-label="Medium" title="Medium">
+								<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.285 7.269a.733.733 0 0 0-.24-.619l-1.77-2.133v-.32h5.498l4.25 9.32 3.736-9.32H21v.319l-1.515 1.451a.45.45 0 0 0-.168.425v10.666a.448.448 0 0 0 .168.425l1.479 1.451v.319h-7.436v-.319l1.529-1.487c.152-.15.152-.195.152-.425V8.401l-4.255 10.785h-.575L5.43 8.401v7.249c-.041.305.06.612.275.833l1.995 2.421v.319H2v-.319l1.995-2.421a.973.973 0 0 0 .257-.833V7.269Z"/></svg>
+							</a>
+							<a class="mk-social-circle" href="https://gitlab.com/otisnado" target="_blank" rel="noopener noreferrer" aria-label="GitLab" title="GitLab">
+								<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="m23.6004 9.5927-.0337-.0862L20.3.9814a.851.851 0 0 0-.3362-.405.8748.8748 0 0 0-.9997.0539.8748.8748 0 0 0-.29.4399l-2.2055 6.748H7.5375l-2.2057-6.748a.8573.8573 0 0 0-.29-.4412.8748.8748 0 0 0-.9997-.0537.8585.8585 0 0 0-.3362.4049L.4332 9.5015l-.0325.0862a6.0657 6.0657 0 0 0 2.0119 7.0105l.0113.0087.03.0213 4.976 3.7264 2.462 1.8633 1.4995 1.1321a1.0085 1.0085 0 0 0 1.2197 0l1.4995-1.1321 2.4619-1.8633 5.006-3.7489.0125-.01a6.0682 6.0682 0 0 0 2.0094-7.003z"/></svg>
+							</a>
+						</div>
+					</div>
+
+					<div class="mk-portrait-wrap in d2">
+						<div class="mk-orbit-ring spin" aria-hidden="true"></div>
+						<div class="mk-portrait-frame">
+							<img src="#variables.basePath#assets/me.png" alt="Oscar Tisnado" width="512" height="485">
+						</div>
+
+						<div class="mk-chip mk-chip--left float" style="left:-4%;top:12%">
+							<span class="mk-chip__icon">#bxsitesIcon( "sparkle" )#</span>
+							<span>SRE in the making</span>
+						</div>
+
+						<div class="mk-chip mk-chip--right float" style="right:-4%;top:46%;animation-delay:-2s">
+							<span class="mk-chip__icon">#bxsitesIcon( "globe" )#</span>
+							<span>Ortus Solutions</span>
+						</div>
+
+						<div class="mk-chip float" style="left:6%;bottom:6%;animation-delay:-4s">
+							<span class="mk-chip__icon">#bxsitesIcon( "github" )#</span>
+							<span>Open source &amp; infra</span>
+						</div>
+					</div>
+				</div>
+			</section>
+		</div>
+
+		<section class="mk-sec" id="links" style="padding-top:32px;padding-bottom:64px">
+			<div class="mk-eyebrow">
+				#bxsitesIcon( "link" )#
+				<span>Links</span>
+			</div>
+			<h2 class="serif mk-sec-title">Find me <em>across the web</em></h2>
+			<p style="color:var(--muted);max-width:600px;margin:0">
+				If you want to reach out, follow my technical notes, or explore what I am working on, start here.
+			</p>
+
+			<div class="mk-links-grid">
+				<a class="mk-link-card lift" href="https://github.com/otisnado" target="_blank" rel="noopener noreferrer">
+					<div>
+						<div class="mk-link-card__head">
+							<span class="mk-link-card__badge">#bxsitesIcon( "github" )#</span>
+							<span class="mk-link-card__handle">@otisnado</span>
+						</div>
+						<h3 class="mk-link-card__title" style="margin-top:16px">GitHub</h3>
+						<p class="mk-link-card__desc">Repositories, Kubernetes &amp; homelab automation, and open-source contributions.</p>
+					</div>
+					<div class="mk-link-card__foot">
+						<span>Visit GitHub</span>
+						<span class="go">&rarr;</span>
+					</div>
+				</a>
+
+				<a class="mk-link-card lift" href="https://www.linkedin.com/in/otisnado/" target="_blank" rel="noopener noreferrer">
+					<div>
+						<div class="mk-link-card__head">
+							<span class="mk-link-card__badge">#bxsitesIcon( "linkedin" )#</span>
+							<span class="mk-link-card__handle">in/otisnado</span>
+						</div>
+						<h3 class="mk-link-card__title" style="margin-top:16px">LinkedIn</h3>
+						<p class="mk-link-card__desc">Professional profile, background, and direct connection requests.</p>
+					</div>
+					<div class="mk-link-card__foot">
+						<span>Connect on LinkedIn</span>
+						<span class="go">&rarr;</span>
+					</div>
+				</a>
+
+				<a class="mk-link-card lift" href="https://medium.com/@otisnado.io" target="_blank" rel="noopener noreferrer">
+					<div>
+						<div class="mk-link-card__head">
+							<span class="mk-link-card__badge">
+								<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.285 7.269a.733.733 0 0 0-.24-.619l-1.77-2.133v-.32h5.498l4.25 9.32 3.736-9.32H21v.319l-1.515 1.451a.45.45 0 0 0-.168.425v10.666a.448.448 0 0 0 .168.425l1.479 1.451v.319h-7.436v-.319l1.529-1.487c.152-.15.152-.195.152-.425V8.401l-4.255 10.785h-.575L5.43 8.401v7.249c-.041.305.06.612.275.833l1.995 2.421v.319H2v-.319l1.995-2.421a.973.973 0 0 0 .257-.833V7.269Z"/></svg>
+							</span>
+							<span class="mk-link-card__handle">@otisnado.io</span>
+						</div>
+						<h3 class="mk-link-card__title" style="margin-top:16px">Medium</h3>
+						<p class="mk-link-card__desc">Articles, technical guides, and notes published on Medium.</p>
+					</div>
+					<div class="mk-link-card__foot">
+						<span>Read on Medium</span>
+						<span class="go">&rarr;</span>
+					</div>
+				</a>
+
+				<a class="mk-link-card lift" href="https://gitlab.com/otisnado" target="_blank" rel="noopener noreferrer">
+					<div>
+						<div class="mk-link-card__head">
+							<span class="mk-link-card__badge">
+								<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="m23.6004 9.5927-.0337-.0862L20.3.9814a.851.851 0 0 0-.3362-.405.8748.8748 0 0 0-.9997.0539.8748.8748 0 0 0-.29.4399l-2.2055 6.748H7.5375l-2.2057-6.748a.8573.8573 0 0 0-.29-.4412.8748.8748 0 0 0-.9997-.0537.8585.8585 0 0 0-.3362.4049L.4332 9.5015l-.0325.0862a6.0657 6.0657 0 0 0 2.0119 7.0105l.0113.0087.03.0213 4.976 3.7264 2.462 1.8633 1.4995 1.1321a1.0085 1.0085 0 0 0 1.2197 0l1.4995-1.1321 2.4619-1.8633 5.006-3.7489.0125-.01a6.0682 6.0682 0 0 0 2.0094-7.003z"/></svg>
+							</span>
+							<span class="mk-link-card__handle">@otisnado</span>
+						</div>
+						<h3 class="mk-link-card__title" style="margin-top:16px">GitLab</h3>
+						<p class="mk-link-card__desc">Additional projects, pipelines, and repositories hosted on GitLab.</p>
+					</div>
+					<div class="mk-link-card__foot">
+						<span>Visit GitLab</span>
+						<span class="go">&rarr;</span>
+					</div>
+				</a>
+
+				<a class="mk-link-card lift" href="#variables.basePath#privacy/index.html">
+					<div>
+						<div class="mk-link-card__head">
+							<span class="mk-link-card__badge">#bxsitesIcon( "globe" )#</span>
+							<span class="mk-link-card__handle">otisnado.com</span>
+						</div>
+						<h3 class="mk-link-card__title" style="margin-top:16px">Privacy Policy</h3>
+						<p class="mk-link-card__desc">How this static site works with GitHub Pages and Cloudflare delivery.</p>
+					</div>
+					<div class="mk-link-card__foot">
+						<span>Read overview</span>
+						<span class="go">&rarr;</span>
+					</div>
+				</a>
+			</div>
+		</section>
+	</main>
+
+	#renderSlot( "footer" )#
+</div>
+</body>
+</html>
+</bx:output>

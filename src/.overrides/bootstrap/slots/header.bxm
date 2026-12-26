@@ -1,0 +1,59 @@
+<bx:include template="#variables.moduleAssetsDir#/icons.bxm">
+<bx:script>
+	variables.currentUrl = variables.page.urlPath ?: "index.html";
+	variables.isHomePage = variables.currentUrl == "index.html";
+	variables.isPrivacyPage = variables.currentUrl == "privacy/index.html";
+</bx:script>
+<bx:output>
+<header class="mk-header">
+	<div class="mk-pill">
+		<a class="mk-brand" href="#variables.basePath#" aria-label="#encodeForHTML( variables.siteConfig.name )# home">
+			<span class="mk-monogram" aria-hidden="true">OT</span>
+			<span class="serif mk-brand__name">#encodeForHTML( variables.siteConfig.name )#</span>
+		</a>
+
+		<nav class="mk-nav-desk" aria-label="Main">
+			<a class="mk-nav-link" href="#variables.basePath#" <bx:if variables.isHomePage>aria-current="page"</bx:if>>Home</a>
+			<a class="mk-nav-link" href="#variables.basePath###links">Links</a>
+			<a class="mk-nav-link" href="#variables.basePath#privacy/index.html" <bx:if variables.isPrivacyPage>aria-current="page"</bx:if>>Privacy</a>
+		</nav>
+
+		<div class="mk-header-actions">
+			<a class="mk-cta-pill mk-cta-desk" href="https://github.com/otisnado" target="_blank" rel="noopener noreferrer">
+				#bxsitesIcon( "github" )#
+				<span>GitHub</span>
+			</a>
+
+			<button
+				type="button"
+				class="mk-icon-btn"
+				@click="dark = !dark"
+				aria-label="#encodeForHTML( variables.strings.toggleDarkMode )#"
+				title="#encodeForHTML( variables.strings.toggleDarkMode )#">
+				<span x-show="!dark">#bxsitesIcon( "moon" )#</span>
+				<span x-show="dark" x-cloak>#bxsitesIcon( "sun" )#</span>
+			</button>
+
+			<button
+				type="button"
+				class="mk-icon-btn mk-burger"
+				@click="menu = !menu"
+				:aria-expanded="menu.toString()"
+				aria-label="Toggle menu">
+				<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+					<line x1="4" y1="7" x2="20" y2="7"/>
+					<line x1="4" y1="12" x2="20" y2="12"/>
+					<line x1="4" y1="17" x2="20" y2="17"/>
+				</svg>
+			</button>
+		</div>
+	</div>
+
+	<nav class="mk-mobile-menu" x-show="menu" x-cloak @click.outside="menu = false" aria-label="Mobile navigation">
+		<a href="#variables.basePath#" @click="menu = false" <bx:if variables.isHomePage>aria-current="page"</bx:if>>Home</a>
+		<a href="#variables.basePath###links" @click="menu = false">Links</a>
+		<a href="#variables.basePath#privacy/index.html" @click="menu = false" <bx:if variables.isPrivacyPage>aria-current="page"</bx:if>>Privacy Policy</a>
+		<a href="https://github.com/otisnado" target="_blank" rel="noopener noreferrer" @click="menu = false">GitHub</a>
+	</nav>
+</header>
+</bx:output>

@@ -1,0 +1,76 @@
+<bx:include template="#variables.moduleAssetsDir#/icons.bxm">
+<bx:include template="includes/site-helpers.bxm">
+<bx:script>
+	variables.faviconUrl = trim( variables.siteConfig.theme.favicon ?: "" );
+	variables.ogDescription = len( variables.page.description ?: "" ) ? variables.page.description : ( variables.siteConfig.description ?: "" );
+</bx:script>
+<bx:output>
+<!doctype html>
+<html lang="#encodeForHTML( variables.currentLocale.len() ? variables.currentLocale : 'en' )#" dir="#encodeForHTML( variables.currentLocaleDir )#">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>#encodeForHTML( variables.page.title )# - #encodeForHTML( variables.siteConfig.name )#</title>
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="#encodeForHTML( variables.siteConfig.name )#">
+	<meta property="og:title" content="#encodeForHTML( variables.page.title )#">
+
+	<bx:if len( variables.page.canonicalUrl )>
+		<link rel="canonical" href="#encodeForHTML( variables.page.canonicalUrl )#">
+	</bx:if>
+
+	<bx:if len( variables.ogDescription )>
+		<meta name="description" content="#encodeForHTML( variables.ogDescription )#">
+		<meta property="og:description" content="#encodeForHTML( variables.ogDescription )#">
+	</bx:if>
+
+	<bx:if len( variables.faviconUrl )>
+		<link rel="icon" href="#resolveAssetUrl( variables.faviconUrl )#">
+	</bx:if>
+
+	<script>
+		( function () {
+			var configuredMode = "#variables.siteConfig.theme.options.colorMode ?: 'auto'#";
+			var stored = localStorage.getItem( "bxsites-theme" );
+			var prefersDark = window.matchMedia( "(prefers-color-scheme: dark)" ).matches;
+			var wantsDark = stored ? stored === "dark" : ( configuredMode === "dark" || ( configuredMode === "auto" && prefersDark ) );
+			if ( wantsDark ) {
+				document.documentElement.setAttribute( "data-theme", "dark" );
+			}
+		} )();
+	</script>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600&display=swap">
+	<link rel="stylesheet" href="#variables.basePath#assets/vendor/bootstrap/bootstrap.min.css">
+	<link rel="stylesheet" href="#themeAssetUrl( 'otisnado.css' )#">
+	<script src="#variables.basePath#assets/vendor/alpine/cdn.min.js" defer></script>
+</head>
+<body
+	x-data="{ dark: document.documentElement.getAttribute( 'data-theme' ) === 'dark', menu: false }"
+	x-init="$watch( 'dark', v => { document.documentElement.setAttribute( 'data-theme', v ? 'dark' : 'light' ); localStorage.setItem( 'bxsites-theme', v ? 'dark' : 'light' ) } )">
+<div class="mk">
+	#renderSlot( "header" )#
+
+	<main style="position:relative">
+		<div aria-hidden="true" style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
+			<div class="blob" style="width:420px;height:420px;left:-140px;top:-40px;background:var(--accent)"></div>
+			<div class="blob" style="width:360px;height:360px;right:-120px;top:160px;background:var(--gold)"></div>
+		</div>
+
+		<div class="mk-article-wrap">
+			<bx:include template="#variables.themeDir#/#variables.bodyFile#">
+		</div>
+	</main>
+
+	#renderSlot( "footer" )#
+</div>
+<script src="#variables.basePath#assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="#variables.basePath#assets/vendor/highlight/highlight.min.js"></script>
+<script src="#moduleAssetUrl( 'highlight-boxlang.js' )#"></script>
+<script>hljs.highlightAll();</script>
+<script src="#moduleAssetUrl( 'copy-code.js' )#" defer></script>
+</body>
+</html>
+</bx:output>

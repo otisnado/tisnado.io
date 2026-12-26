@@ -1,9 +1,9 @@
 name: "Oscar Tisnado"
-description: "Welcome to my home page. If you want to ping me, find my links here."
+description: "Oscar Tisnado — SRE in the making at Ortus Solutions. Welcome to my home page."
 baseURL: "https://otisnado.com/"
 source: src
 theme:
-  name: notion
+  name: bootstrap
   options:
     colorMode: auto
     breadcrumbs: false
