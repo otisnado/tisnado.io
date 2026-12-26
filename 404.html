@@ -22,12 +22,12 @@
 	
 
 	
-		<link rel="icon" href="/assets/me.png">
+		<link rel="icon" href="/assets/favicon.svg">
 	
 
 	<script>
 		( function () {
-			var configuredMode = "auto";
+			var configuredMode = "dark";
 			var stored = localStorage.getItem( "bxsites-theme" );
 			var prefersDark = window.matchMedia( "(prefers-color-scheme: dark)" ).matches;
 			var wantsDark = stored ? stored === "dark" : ( configuredMode === "dark" || ( configuredMode === "auto" && prefersDark ) );
@@ -39,43 +39,38 @@
 
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600&display=swap">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
 	<link rel="stylesheet" href="/assets/vendor/bootstrap/bootstrap.min.css">
-	<link rel="stylesheet" href="/assets/theme/otisnado.b10a6016.css">
+	<link rel="stylesheet" href="/assets/theme/otisnado.d4597b75.css">
 	<script src="/assets/vendor/alpine/cdn.min.js" defer></script>
 </head>
 <body
 	x-data="{ dark: document.documentElement.getAttribute( 'data-theme' ) === 'dark', menu: false }"
 	x-init="$watch( 'dark', v => { document.documentElement.setAttribute( 'data-theme', v ? 'dark' : 'light' ); localStorage.setItem( 'bxsites-theme', v ? 'dark' : 'light' ) } )">
-<div class="mk">
+<div class="ot-shell">
 	
 
 
 
-<header class="mk-header">
-	<div class="mk-pill">
-		<a class="mk-brand" href="/" aria-label="Oscar Tisnado home">
-			<span class="mk-monogram" aria-hidden="true">OT</span>
-			<span class="serif mk-brand__name">Oscar Tisnado</span>
+<header class="ot-nav">
+	<div class="ot-nav__inner">
+		<a class="ot-brand" href="/" aria-label="Oscar Tisnado home">
+			<span class="ot-brand__mark" aria-hidden="true">OT</span>
+			<span class="ot-brand__text">Oscar Tisnado</span>
 		</a>
 
-		<nav class="mk-nav-desk" aria-label="Main">
-			<a class="mk-nav-link" href="/" >Home</a>
-			<a class="mk-nav-link" href="/#stack">Stack</a>
-			<a class="mk-nav-link" href="/#experience">Experience</a>
-			<a class="mk-nav-link" href="/#links">Links</a>
-			<a class="mk-nav-link" href="/privacy/index.html" >Privacy</a>
+		<nav class="ot-nav__links" aria-label="Main">
+			<a class="ot-nav__link" href="/" >Overview</a>
+			<a class="ot-nav__link" href="/#stack">Stack</a>
+			<a class="ot-nav__link" href="/#experience">Experience</a>
+			<a class="ot-nav__link" href="/#links">Connect</a>
+			<a class="ot-nav__link" href="/privacy/index.html" >Privacy</a>
 		</nav>
 
-		<div class="mk-header-actions">
-			<a class="mk-cta-pill mk-cta-desk" href="mailto:otisnado@ortussolutions.com">
-				<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
-				<span>Get in touch</span>
-			</a>
-
+		<div class="ot-nav__actions">
 			<button
 				type="button"
-				class="mk-icon-btn"
+				class="ot-icon-btn"
 				@click="dark = !dark"
 				aria-label="Toggle dark mode"
 				title="Toggle dark mode">
@@ -83,9 +78,14 @@
 				<span x-show="dark" x-cloak><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
 			</button>
 
+			<a class="ot-btn-nav" href="mailto:otisnado@ortussolutions.com">
+				<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+				<span>Email me</span>
+			</a>
+
 			<button
 				type="button"
-				class="mk-icon-btn mk-burger"
+				class="ot-icon-btn ot-burger"
 				@click="menu = !menu"
 				:aria-expanded="menu.toString()"
 				aria-label="Toggle menu">
@@ -98,29 +98,24 @@
 		</div>
 	</div>
 
-	<nav class="mk-mobile-menu" x-show="menu" x-cloak @click.outside="menu = false" aria-label="Mobile navigation">
-		<a href="/" @click="menu = false" >Home</a>
+	<nav class="ot-mobile-drawer" x-show="menu" x-cloak @click.outside="menu = false" aria-label="Mobile navigation">
+		<a href="/" @click="menu = false" >Overview</a>
 		<a href="/#stack" @click="menu = false">Stack</a>
 		<a href="/#experience" @click="menu = false">Experience</a>
-		<a href="/#links" @click="menu = false">Links</a>
+		<a href="/#links" @click="menu = false">Connect</a>
 		<a href="/privacy/index.html" @click="menu = false" >Privacy Policy</a>
-		<a href="mailto:otisnado@ortussolutions.com" @click="menu = false">Email me</a>
+		<a href="mailto:otisnado@ortussolutions.com" @click="menu = false">otisnado@ortussolutions.com</a>
 	</nav>
 </header>
 
 
 
-	<main style="position:relative">
-		<div aria-hidden="true" style="position:absolute;inset:0;overflow:hidden;pointer-events:none">
-			<div class="blob" style="width:420px;height:420px;left:-140px;top:-40px;background:var(--accent)"></div>
-			<div class="blob" style="width:360px;height:360px;right:-120px;top:160px;background:var(--gold)"></div>
-		</div>
-
-		<div class="mk-article-wrap">
+	<main>
+		<div class="ot-article-wrap">
 			
 
 
-<article class="mk-article">
+<article class="ot-article">
 	<h1 class="page-title" id="page-title">
 		
 		Page Not Found
@@ -128,7 +123,7 @@
 
 	
 
-	<div class="mk-article-body">
+	<div>
 		<p>Sorry, that page doesn&#x27;t exist. Try the search box, or head back to the homepage.</p>
 	</div>
 
@@ -142,53 +137,24 @@
 	
 
 
-<footer class="mk-footer">
-	<div class="mk-footer__inner">
-		<div class="mk-footer__top">
-			<div>
-				<a class="mk-brand" href="/">
-					<span class="mk-monogram" aria-hidden="true">OT</span>
-					<span class="serif mk-brand__name">Oscar Tisnado</span>
-				</a>
-				<p style="color:var(--muted);font-size:14px;margin:12px 0 0;max-width:320px">
-					DevOps Engineer at Ortus Solutions. Cloud, hybrid &amp; on-premises infrastructure, Kubernetes, IaC, and observability.
-				</p>
-			</div>
-
-			<div class="mk-footer__cols">
-				<div class="mk-footer__col">
-					<div class="mk-footer__col-title">Navigation</div>
-					<a href="/">Home</a>
-					<a href="/#stack">Tech Stack</a>
-					<a href="/#experience">Experience</a>
-					<a href="/#links">Links</a>
-					<a href="/privacy/index.html">Privacy Policy</a>
-				</div>
-				<div class="mk-footer__col">
-					<div class="mk-footer__col-title">Connect</div>
-					<a href="mailto:otisnado@ortussolutions.com">Email</a>
-					<a href="https://github.com/otisnado" target="_blank" rel="noopener noreferrer">GitHub</a>
-					<a href="https://www.linkedin.com/in/otisnado/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-					<a href="https://medium.com/@otisnado.io" target="_blank" rel="noopener noreferrer">Medium</a>
-					<a href="https://gitlab.com/otisnado" target="_blank" rel="noopener noreferrer">GitLab</a>
-				</div>
-			</div>
+<footer class="ot-footer">
+	<div class="ot-footer__inner">
+		<div>
+			&copy; 2026 <strong style="color:var(--text)">Oscar Tisnado</strong> &middot; DevOps Engineer
 		</div>
 
-		<div class="mk-footer__bottom">
-			<div>&copy; 2026 Oscar Tisnado.</div>
-			<div class="mk-footer__meta">
-				<a href="https://bxsites.io" target="_blank" rel="noopener noreferrer">
-					<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2c.3 3.6 1 6.2 2.1 7.9C15.2 11.5 17 12.5 20 13c-3 .5-4.8 1.5-5.9 3.1C13 17.8 12.3 20.4 12 24c-.3-3.6-1-6.2-2.1-7.9C8.8 14.5 7 13.5 4 13c3-.5 4.8-1.5 5.9-3.1C11 8.2 11.7 5.6 12 2Z"/></svg>
-					<span>Built with BxSites</span>
-				</a>
-				<button type="button" class="mk-top-btn" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
-					<span>Back to top</span>
-					<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-						<polyline points="18 15 12 9 6 15"/>
-					</svg>
-				</button>
-			</div>
+		<div class="ot-footer__links">
+			<a href="mailto:otisnado@ortussolutions.com">Email</a>
+			<a href="https://github.com/otisnado" target="_blank" rel="noopener noreferrer">GitHub</a>
+			<a href="https://www.linkedin.com/in/otisnado/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+			<a href="/privacy/index.html">Privacy</a>
+			<a href="https://bxsites.io" target="_blank" rel="noopener noreferrer">
+				<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2c.3 3.6 1 6.2 2.1 7.9C15.2 11.5 17 12.5 20 13c-3 .5-4.8 1.5-5.9 3.1C13 17.8 12.3 20.4 12 24c-.3-3.6-1-6.2-2.1-7.9C8.8 14.5 7 13.5 4 13c3-.5 4.8-1.5 5.9-3.1C11 8.2 11.7 5.6 12 2Z"/></svg>
+				<span>Built with BxSites</span>
+			</a>
+			<button type="button" class="ot-top-btn" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
+				<span>&uarr; Top</span>
+			</button>
 		</div>
 	</div>
 </footer>
