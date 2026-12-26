@@ -14,9 +14,6 @@ footer: true
 repo:
   url: "https://github.com/otisnado/tisnado.io"
 social:
-  - url: "mailto:otisnado@ortussolutions.com"
-    icon: email
-    label: "Email"
   - url: "https://github.com/otisnado"
     icon: github
     label: "GitHub"

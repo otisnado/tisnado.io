@@ -31,9 +31,9 @@
 				<span x-show="dark" x-cloak>#bxsitesIcon( "sun" )#</span>
 			</button>
 
-			<a class="ot-btn-nav" href="mailto:otisnado@ortussolutions.com">
-				#bxsitesIcon( "email" )#
-				<span>Email me</span>
+			<a class="ot-btn-nav" href="#variables.basePath###links">
+				#bxsitesIcon( "link" )#
+				<span>Connect</span>
 			</a>
 
 			<button
@@ -57,7 +57,6 @@
 		<a href="#variables.basePath###experience" @click="menu = false">Experience</a>
 		<a href="#variables.basePath###links" @click="menu = false">Connect</a>
 		<a href="#variables.basePath#privacy/index.html" @click="menu = false" <bx:if variables.isPrivacyPage>aria-current="page"</bx:if>>Privacy Policy</a>
-		<a href="mailto:otisnado@ortussolutions.com" @click="menu = false">otisnado@ortussolutions.com</a>
 	</nav>
 </header>
 </bx:output>

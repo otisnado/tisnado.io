@@ -59,6 +59,7 @@ body {
 .ot-shell {
 	position: relative;
 	min-height: 100vh;
+	padding-top: 66px;
 	display: flex;
 	flex-direction: column;
 	background-color: var(--bg);
@@ -70,7 +71,7 @@ body {
 	font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 	font-size: 16px;
 	line-height: 1.65;
-	overflow-x: hidden;
+	overflow-x: clip;
 }
 
 .ot-shell main {
@@ -103,8 +104,10 @@ body {
 
 /* Architectural Top Navbar */
 .ot-nav {
-	position: sticky;
+	position: fixed;
 	top: 0;
+	left: 0;
+	right: 0;
 	z-index: 50;
 	background: var(--glass);
 	border-bottom: 1px solid var(--border);
@@ -483,6 +486,7 @@ body {
 /* Sections */
 .ot-section {
 	padding: 52px 0 20px;
+	scroll-margin-top: 84px;
 }
 
 .ot-section__head {

@@ -79,9 +79,9 @@
 								<span>View Experience</span>
 								<span>&rarr;</span>
 							</a>
-							<a class="ot-btn-secondary" href="mailto:otisnado@ortussolutions.com">
-								#bxsitesIcon( "email" )#
-								<span>otisnado@ortussolutions.com</span>
+							<a class="ot-btn-secondary" href="https://www.linkedin.com/in/otisnado/" target="_blank" rel="noopener noreferrer">
+								#bxsitesIcon( "linkedin" )#
+								<span>Connect on LinkedIn</span>
 							</a>
 						</div>
 
@@ -397,17 +397,6 @@
 				</div>
 
 				<div class="ot-connect-grid">
-					<a class="ot-connect-card" href="mailto:otisnado@ortussolutions.com">
-						<div class="ot-connect-card__left">
-							<span class="ot-connect-card__icon">#bxsitesIcon( "email" )#</span>
-							<div style="min-width:0">
-								<div class="ot-connect-card__title">Email</div>
-								<div class="ot-connect-card__sub">otisnado@ortussolutions.com</div>
-							</div>
-						</div>
-						<span class="ot-connect-card__arrow">&rarr;</span>
-					</a>
-
 					<a class="ot-connect-card" href="https://github.com/otisnado" target="_blank" rel="noopener noreferrer">
 						<div class="ot-connect-card__left">
 							<span class="ot-connect-card__icon">#bxsitesIcon( "github" )#</span>

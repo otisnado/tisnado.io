@@ -7,9 +7,10 @@
 		</div>
 
 		<div class="ot-footer__links">
-			<a href="mailto:otisnado@ortussolutions.com">Email</a>
 			<a href="https://github.com/otisnado" target="_blank" rel="noopener noreferrer">GitHub</a>
 			<a href="https://www.linkedin.com/in/otisnado/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+			<a href="https://medium.com/@otisnado.io" target="_blank" rel="noopener noreferrer">Medium</a>
+			<a href="https://gitlab.com/otisnado" target="_blank" rel="noopener noreferrer">GitLab</a>
 			<a href="#variables.basePath#privacy/index.html">Privacy</a>
 			<a href="https://bxsites.io" target="_blank" rel="noopener noreferrer">
 				#bxsitesIcon( "sparkle" )#
