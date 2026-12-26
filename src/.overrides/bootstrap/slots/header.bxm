@@ -14,14 +14,16 @@
 
 		<nav class="mk-nav-desk" aria-label="Main">
 			<a class="mk-nav-link" href="#variables.basePath#" <bx:if variables.isHomePage>aria-current="page"</bx:if>>Home</a>
+			<a class="mk-nav-link" href="#variables.basePath###stack">Stack</a>
+			<a class="mk-nav-link" href="#variables.basePath###experience">Experience</a>
 			<a class="mk-nav-link" href="#variables.basePath###links">Links</a>
 			<a class="mk-nav-link" href="#variables.basePath#privacy/index.html" <bx:if variables.isPrivacyPage>aria-current="page"</bx:if>>Privacy</a>
 		</nav>
 
 		<div class="mk-header-actions">
-			<a class="mk-cta-pill mk-cta-desk" href="https://github.com/otisnado" target="_blank" rel="noopener noreferrer">
-				#bxsitesIcon( "github" )#
-				<span>GitHub</span>
+			<a class="mk-cta-pill mk-cta-desk" href="mailto:otisnado@ortussolutions.com">
+				#bxsitesIcon( "email" )#
+				<span>Get in touch</span>
 			</a>
 
 			<button
@@ -51,9 +53,11 @@
 
 	<nav class="mk-mobile-menu" x-show="menu" x-cloak @click.outside="menu = false" aria-label="Mobile navigation">
 		<a href="#variables.basePath#" @click="menu = false" <bx:if variables.isHomePage>aria-current="page"</bx:if>>Home</a>
+		<a href="#variables.basePath###stack" @click="menu = false">Stack</a>
+		<a href="#variables.basePath###experience" @click="menu = false">Experience</a>
 		<a href="#variables.basePath###links" @click="menu = false">Links</a>
 		<a href="#variables.basePath#privacy/index.html" @click="menu = false" <bx:if variables.isPrivacyPage>aria-current="page"</bx:if>>Privacy Policy</a>
-		<a href="https://github.com/otisnado" target="_blank" rel="noopener noreferrer" @click="menu = false">GitHub</a>
+		<a href="mailto:otisnado@ortussolutions.com" @click="menu = false">Email me</a>
 	</nav>
 </header>
 </bx:output>

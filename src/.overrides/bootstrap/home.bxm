@@ -11,10 +11,10 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>#encodeForHTML( variables.siteConfig.name )# — SRE &amp; Software Engineer</title>
+	<title>#encodeForHTML( variables.siteConfig.name )# — DevOps Engineer</title>
 	<meta property="og:type" content="website">
 	<meta property="og:site_name" content="#encodeForHTML( variables.siteConfig.name )#">
-	<meta property="og:title" content="#encodeForHTML( variables.siteConfig.name )#">
+	<meta property="og:title" content="#encodeForHTML( variables.siteConfig.name )# — DevOps Engineer">
 
 	<bx:if len( variables.canonicalHome )>
 		<link rel="canonical" href="#encodeForHTML( variables.canonicalHome )#">
@@ -67,7 +67,7 @@
 					<div>
 						<div class="mk-status-pill in">
 							<span class="mk-pulse-dot" aria-hidden="true"></span>
-							<span>SRE in the making &middot; Ortus Solutions</span>
+							<span>DevOps Engineer &middot; Ortus Solutions</span>
 						</div>
 
 						<h1 class="serif mk-hero-title in d1">
@@ -75,24 +75,24 @@
 						</h1>
 
 						<p class="serif mk-hero-lead in d2">
-							Building reliable <em>cloud infrastructure</em>, automation, and web platforms.
+							Automating <em>cloud, hybrid, and on-premises</em> infrastructure.
 						</p>
 
 						<p class="mk-hero-bio in d3">
-							Welcome to my home page. If you want to ping me, follow my work, or connect online, pick any of the channels below.
+							Hands-on, analytical DevOps Engineer focused on automation and continuous improvement &mdash; solving complex challenges across Kubernetes, Infrastructure as Code, CI/CD, and observability for production platforms.
 						</p>
 
 						<div class="mk-hero-ctas in d4">
-							<a class="mk-btn-primary" href="##links">
-								<span>Connect with me</span>
+							<a class="mk-btn-primary" href="##experience">
+								<span>Explore experience</span>
 								<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 									<line x1="5" y1="12" x2="19" y2="12"/>
 									<polyline points="12 5 19 12 12 19"/>
 								</svg>
 							</a>
-							<a class="mk-btn-outline" href="https://github.com/otisnado" target="_blank" rel="noopener noreferrer">
-								#bxsitesIcon( "github" )#
-								<span>Explore GitHub</span>
+							<a class="mk-btn-outline" href="mailto:otisnado@ortussolutions.com">
+								#bxsitesIcon( "email" )#
+								<span>otisnado@ortussolutions.com</span>
 							</a>
 						</div>
 
@@ -109,6 +109,9 @@
 							<a class="mk-social-circle" href="https://gitlab.com/otisnado" target="_blank" rel="noopener noreferrer" aria-label="GitLab" title="GitLab">
 								<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="m23.6004 9.5927-.0337-.0862L20.3.9814a.851.851 0 0 0-.3362-.405.8748.8748 0 0 0-.9997.0539.8748.8748 0 0 0-.29.4399l-2.2055 6.748H7.5375l-2.2057-6.748a.8573.8573 0 0 0-.29-.4412.8748.8748 0 0 0-.9997-.0537.8585.8585 0 0 0-.3362.4049L.4332 9.5015l-.0325.0862a6.0657 6.0657 0 0 0 2.0119 7.0105l.0113.0087.03.0213 4.976 3.7264 2.462 1.8633 1.4995 1.1321a1.0085 1.0085 0 0 0 1.2197 0l1.4995-1.1321 2.4619-1.8633 5.006-3.7489.0125-.01a6.0682 6.0682 0 0 0 2.0094-7.003z"/></svg>
 							</a>
+							<a class="mk-social-circle" href="mailto:otisnado@ortussolutions.com" aria-label="Email" title="Email">
+								#bxsitesIcon( "email" )#
+							</a>
 						</div>
 					</div>
 
@@ -120,34 +123,285 @@
 
 						<div class="mk-chip mk-chip--left float" style="left:-4%;top:12%">
 							<span class="mk-chip__icon">#bxsitesIcon( "sparkle" )#</span>
-							<span>SRE in the making</span>
+							<span>Kubernetes &amp; IaC</span>
 						</div>
 
 						<div class="mk-chip mk-chip--right float" style="right:-4%;top:46%;animation-delay:-2s">
 							<span class="mk-chip__icon">#bxsitesIcon( "globe" )#</span>
-							<span>Ortus Solutions</span>
+							<span>AWS &middot; Azure &middot; GCP</span>
 						</div>
 
 						<div class="mk-chip float" style="left:6%;bottom:6%;animation-delay:-4s">
 							<span class="mk-chip__icon">#bxsitesIcon( "github" )#</span>
-							<span>Open source &amp; infra</span>
+							<span>BoxLang &amp; DevOps</span>
 						</div>
 					</div>
 				</div>
 			</section>
 		</div>
 
-		<section class="mk-sec" id="links" style="padding-top:32px;padding-bottom:64px">
+		<!--- Snapshot stats strip --->
+		<section class="mk-sec" style="padding-top:16px;padding-bottom:24px">
+			<div class="mk-stats-strip">
+				<div class="mk-stat-cell">
+					<div class="mk-stat-val">6+ yrs</div>
+					<div class="mk-stat-label">Cloud, DevOps &amp; Systems Architecture</div>
+				</div>
+				<div class="mk-stat-cell">
+					<div class="mk-stat-val">3 Clouds</div>
+					<div class="mk-stat-label">AWS, Azure &amp; GCP Marketplace Ops</div>
+				</div>
+				<div class="mk-stat-cell">
+					<div class="mk-stat-val">RKE2 &middot; K3s &middot; AKS</div>
+					<div class="mk-stat-label">Kubernetes &amp; Docker Swarm Clusters</div>
+				</div>
+				<div class="mk-stat-cell">
+					<div class="mk-stat-val">BoxLang &amp; JVM</div>
+					<div class="mk-stat-label">Production Platform &amp; APM Engineering</div>
+				</div>
+			</div>
+		</section>
+
+		<!--- Core Stack & Areas of Expertise --->
+		<section class="mk-sec" id="stack" style="padding-top:44px;padding-bottom:32px">
+			<div class="mk-eyebrow">
+				#bxsitesIcon( "sparkle" )#
+				<span>Core Stack</span>
+			</div>
+			<h2 class="serif mk-sec-title">Areas of <em>expertise</em></h2>
+			<p style="color:var(--muted);max-width:640px;margin:0">
+				Tools, platforms, and practices I use day to day across cloud, hybrid, and bare-metal environments.
+			</p>
+
+			<div class="mk-stack-grid">
+				<div class="mk-stack-card lift">
+					<h3 class="mk-stack-card__title">
+						<span class="mk-stack-card__icon">
+							<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+						</span>
+						<span>Containers &amp; Orchestration</span>
+					</h3>
+					<div class="mk-tags">
+						<span class="mk-tag">Kubernetes (RKE2, K3s, AKS)</span>
+						<span class="mk-tag">Docker Swarm</span>
+						<span class="mk-tag">Portainer</span>
+						<span class="mk-tag">Podman</span>
+						<span class="mk-tag">Nginx</span>
+					</div>
+				</div>
+
+				<div class="mk-stack-card lift">
+					<h3 class="mk-stack-card__title">
+						<span class="mk-stack-card__icon">
+							<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+						</span>
+						<span>CI/CD, IaC &amp; Automation</span>
+					</h3>
+					<div class="mk-tags">
+						<span class="mk-tag">Terraform</span>
+						<span class="mk-tag">HashiCorp Packer</span>
+						<span class="mk-tag">Ansible</span>
+						<span class="mk-tag">GitHub Actions</span>
+						<span class="mk-tag">Azure DevOps</span>
+						<span class="mk-tag">SlingData.IO</span>
+						<span class="mk-tag">rclone</span>
+					</div>
+				</div>
+
+				<div class="mk-stack-card lift">
+					<h3 class="mk-stack-card__title">
+						<span class="mk-stack-card__icon">#bxsitesIcon( "globe" )#</span>
+						<span>Cloud &amp; Infrastructure</span>
+					</h3>
+					<div class="mk-tags">
+						<span class="mk-tag">AWS (IAM Roles Anywhere &amp; Marketplace)</span>
+						<span class="mk-tag">Azure Marketplace</span>
+						<span class="mk-tag">GCP Marketplace</span>
+						<span class="mk-tag">DigitalOcean</span>
+						<span class="mk-tag">On-Premises / Bare-Metal</span>
+					</div>
+				</div>
+
+				<div class="mk-stack-card lift">
+					<h3 class="mk-stack-card__title">
+						<span class="mk-stack-card__icon">
+							<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+						</span>
+						<span>Systems &amp; Databases</span>
+					</h3>
+					<div class="mk-tags">
+						<span class="mk-tag">Ubuntu 24.04 LTS</span>
+						<span class="mk-tag">RHEL 8</span>
+						<span class="mk-tag">Arch Linux</span>
+						<span class="mk-tag">Windows Server</span>
+						<span class="mk-tag">MariaDB</span>
+						<span class="mk-tag">SQL Server</span>
+						<span class="mk-tag">Oracle 12c</span>
+						<span class="mk-tag">cPanel / WHM</span>
+					</div>
+				</div>
+
+				<div class="mk-stack-card lift">
+					<h3 class="mk-stack-card__title">
+						<span class="mk-stack-card__icon">
+							<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+						</span>
+						<span>Observability &amp; Diagnostics</span>
+					</h3>
+					<div class="mk-tags">
+						<span class="mk-tag">Prometheus</span>
+						<span class="mk-tag">Grafana</span>
+						<span class="mk-tag">Elasticsearch</span>
+						<span class="mk-tag">Kibana</span>
+						<span class="mk-tag">Elastic APM</span>
+						<span class="mk-tag">JVM Heap Dumps (Eclipse MAT)</span>
+					</div>
+				</div>
+
+				<div class="mk-stack-card lift">
+					<h3 class="mk-stack-card__title">
+						<span class="mk-stack-card__icon">
+							<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+						</span>
+						<span>Ecosystem &amp; Development</span>
+					</h3>
+					<div class="mk-tags">
+						<span class="mk-tag">BoxLang</span>
+						<span class="mk-tag">CommandBox</span>
+						<span class="mk-tag">ColdBox</span>
+						<span class="mk-tag">ContentBox</span>
+						<span class="mk-tag">Java</span>
+						<span class="mk-tag">Node.js</span>
+						<span class="mk-tag">Golang</span>
+						<span class="mk-tag">Agile Methodologies</span>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!--- Professional Experience --->
+		<section class="mk-sec" id="experience" style="padding-top:44px;padding-bottom:32px">
+			<div class="mk-eyebrow">
+				#bxsitesIcon( "clock" )#
+				<span>Career</span>
+			</div>
+			<h2 class="serif mk-sec-title">Professional <em>experience</em></h2>
+			<p style="color:var(--muted);max-width:640px;margin:0">
+				Six-plus years building, migrating, securing, and automating infrastructure across startups, enterprise banking, and software platforms.
+			</p>
+
+			<div class="mk-exp-list">
+				<article class="mk-exp-card mk-exp-card--featured">
+					<div class="mk-exp-head">
+						<div>
+							<h3 class="mk-exp-role">DevOps Engineer</h3>
+							<div class="mk-exp-company">Ortus Solutions</div>
+						</div>
+						<span class="mk-exp-period">Sep 2024 &ndash; Present</span>
+					</div>
+					<ul class="mk-exp-bullets">
+						<li>Administer cloud, hybrid, and on-premises infrastructure for production platforms including BoxLang, CommandBox, ContentBox, ColdBox, ForgeBox, StacheBox, and CFCasts.</li>
+						<li>Publish and maintain VM offerings on AWS, Azure, and GCP Marketplaces with automated image builds using HashiCorp Packer and Ansible.</li>
+						<li>Automate reproducible cloud provisioning with Terraform (IaC) across multiple providers.</li>
+						<li>Operate Docker Swarm clusters, Portainer, domain-based Nginx reverse proxies, and Kubernetes clusters (RKE2, K3s) on bare-metal, DigitalOcean, AWS, and Azure.</li>
+						<li>Design and maintain GitHub Actions CI/CD pipelines (migrating legacy Bitbucket and Jenkins workflows) alongside automated RHEL 8 and Windows Server 2019/2022 image builds.</li>
+						<li>Lead infrastructure and database migrations from legacy Windows Server (SQL Server 2014, Adobe ColdFusion, Ipswitch IMail Server) to Ubuntu 24.04 with cPanel/WHM, BoxLang, and MariaDB 12 using SlingData.IO and rclone.</li>
+						<li>Engineer JVM observability and performance diagnostics (heap dump analysis with Eclipse MAT) using Elastic APM, Elasticsearch, Kibana, Prometheus, and Grafana.</li>
+						<li>Implement security controls using scoped API tokens, temporary credentials via AWS IAM Roles Anywhere, OAuth2/Keycloak proxies, and access restriction policies.</li>
+					</ul>
+				</article>
+
+				<article class="mk-exp-card">
+					<div class="mk-exp-head">
+						<div>
+							<h3 class="mk-exp-role">DevOps Engineer</h3>
+							<div class="mk-exp-company">Stefanini Group</div>
+						</div>
+						<span class="mk-exp-period">Feb 2022 &ndash; May 2024</span>
+					</div>
+					<ul class="mk-exp-bullets">
+						<li>Implemented DevOps practices in a banking environment using Azure DevOps.</li>
+						<li>Managed Azure Pipelines for automated deployments to Azure Kubernetes Service (AKS) and Azure API Management.</li>
+						<li>Integrated Azure DevOps workflows with Oracle 12c database services.</li>
+						<li>Developed custom automation tasks integrating Azure DevOps with OpenVMS 8.4.</li>
+						<li>Built a CLI application in Golang using Cobra and Viper.</li>
+					</ul>
+				</article>
+
+				<article class="mk-exp-card">
+					<div class="mk-exp-head">
+						<div>
+							<h3 class="mk-exp-role">Cloud &amp; Solutions Architect</h3>
+							<div class="mk-exp-company">i-Strategies</div>
+						</div>
+						<span class="mk-exp-period">Sep 2020 &ndash; Feb 2022</span>
+					</div>
+					<ul class="mk-exp-bullets">
+						<li>Designed, implemented, and managed AWS infrastructure for Spring Boot and ExpressJS microservices.</li>
+						<li>Administered CI/CD pipelines using Amazon Developer Tools.</li>
+						<li>Executed cloud-to-cloud migrations from AWS to Azure for high-concurrency VM workloads.</li>
+						<li>Containerized legacy .NET Core and Java applications with Docker.</li>
+						<li>Designed infrastructure for Kubernetes deployments in on-premises environments.</li>
+					</ul>
+				</article>
+
+				<article class="mk-exp-card">
+					<div class="mk-exp-head">
+						<div>
+							<h3 class="mk-exp-role">Technical Consultant</h3>
+							<div class="mk-exp-company">Fundaci&oacute;n Gloria de Kriete</div>
+						</div>
+						<span class="mk-exp-period">Oct 2018 &ndash; Oct 2019</span>
+					</div>
+					<ul class="mk-exp-bullets">
+						<li>Administered Microsoft Office 365 (users and tenant configuration) and web hosting for public and private sites.</li>
+					</ul>
+				</article>
+			</div>
+
+			<div class="mk-meta-strip">
+				<div class="mk-meta-box">
+					<div class="mk-meta-box__label">Languages</div>
+					<p class="mk-meta-box__value">Spanish (Native) &middot; English (Technical / Working)</p>
+				</div>
+				<div class="mk-meta-box">
+					<div class="mk-meta-box__label">Strengths</div>
+					<p class="mk-meta-box__value">Teamwork &middot; Assertive communication &middot; Small-team leadership &middot; Critical thinking</p>
+				</div>
+				<div class="mk-meta-box">
+					<div class="mk-meta-box__label">Beyond Work</div>
+					<p class="mk-meta-box__value">Playing drums &middot; Movies &amp; series &middot; Following emerging tech trends</p>
+				</div>
+			</div>
+		</section>
+
+		<!--- Links & Contact --->
+		<section class="mk-sec" id="links" style="padding-top:44px;padding-bottom:64px">
 			<div class="mk-eyebrow">
 				#bxsitesIcon( "link" )#
-				<span>Links</span>
+				<span>Links &amp; Contact</span>
 			</div>
 			<h2 class="serif mk-sec-title">Find me <em>across the web</em></h2>
 			<p style="color:var(--muted);max-width:600px;margin:0">
-				If you want to reach out, follow my technical notes, or explore what I am working on, start here.
+				Whether you are from the BoxLang / DevOps community or reaching out about an engineering role, feel free to connect.
 			</p>
 
 			<div class="mk-links-grid">
+				<a class="mk-link-card lift" href="mailto:otisnado@ortussolutions.com">
+					<div>
+						<div class="mk-link-card__head">
+							<span class="mk-link-card__badge">#bxsitesIcon( "email" )#</span>
+							<span class="mk-link-card__handle">Direct email</span>
+						</div>
+						<h3 class="mk-link-card__title" style="margin-top:16px">Email</h3>
+						<p class="mk-link-card__desc">otisnado@ortussolutions.com &mdash; best way to reach me directly.</p>
+					</div>
+					<div class="mk-link-card__foot">
+						<span>Send an email</span>
+						<span class="go">&rarr;</span>
+					</div>
+				</a>
+
 				<a class="mk-link-card lift" href="https://github.com/otisnado" target="_blank" rel="noopener noreferrer">
 					<div>
 						<div class="mk-link-card__head">
@@ -170,7 +424,7 @@
 							<span class="mk-link-card__handle">in/otisnado</span>
 						</div>
 						<h3 class="mk-link-card__title" style="margin-top:16px">LinkedIn</h3>
-						<p class="mk-link-card__desc">Professional profile, background, and direct connection requests.</p>
+						<p class="mk-link-card__desc">Full career history, endorsements, and direct messaging.</p>
 					</div>
 					<div class="mk-link-card__foot">
 						<span>Connect on LinkedIn</span>

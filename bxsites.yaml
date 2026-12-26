@@ -1,5 +1,5 @@
 name: "Oscar Tisnado"
-description: "Oscar Tisnado — SRE in the making at Ortus Solutions. Welcome to my home page."
+description: "Oscar Tisnado — DevOps Engineer at Ortus Solutions. Cloud, hybrid, Kubernetes, IaC, and observability."
 baseURL: "https://otisnado.com/"
 source: src
 theme:
@@ -14,6 +14,9 @@ footer: true
 repo:
   url: "https://github.com/otisnado/tisnado.io"
 social:
+  - url: "mailto:otisnado@ortussolutions.com"
+    icon: email
+    label: "Email"
   - url: "https://github.com/otisnado"
     icon: github
     label: "GitHub"
